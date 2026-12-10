@@ -1,0 +1,14 @@
+{
+    "total_customers": 7043,
+    "total_columns": 21,
+    "unique_customers": 7043,
+    "duplicate_rows": 0,
+    "duplicate_customer_ids": 0,
+    "explicit_missing_values": 0,
+    "hidden_blank_values": 11,
+    "invalid_total_charges": 11,
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "churn_rate_percentage": 26.54,
+    "majority_baseline_accuracy": 73.46
+}
