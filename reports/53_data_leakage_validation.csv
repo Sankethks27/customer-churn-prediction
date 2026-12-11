@@ -1,0 +1,7 @@
+Validation,Passed
+Target excluded from predictors,True
+Customer identifier excluded,True
+Training and testing rows disjoint,True
+Scaler means match training data,True
+Training and testing feature consistency,True
+Original dataset preserved,True

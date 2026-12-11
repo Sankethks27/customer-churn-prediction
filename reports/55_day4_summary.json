@@ -1,0 +1,37 @@
+{
+    "project": "Customer Churn Prediction",
+    "day": 4,
+    "stage": "Feature Engineering",
+    "total_customers": 7043,
+    "training_customers": 5634,
+    "testing_customers": 1409,
+    "test_size": 0.2,
+    "random_state": 42,
+    "original_features": 19,
+    "engineered_features": 10,
+    "combined_features": 29,
+    "numerical_features": 6,
+    "categorical_features": 23,
+    "transformed_features": 69,
+    "training_churn_rate": 26.54,
+    "testing_churn_rate": 26.54,
+    "class_imbalance_ratio": 2.7686,
+    "class_weights": {
+        "0": 0.6805991785455424,
+        "1": 1.8842809364548494
+    },
+    "numerical_preprocessing": [
+        "Median Imputation",
+        "StandardScaler"
+    ],
+    "categorical_preprocessing": [
+        "Most Frequent Imputation",
+        "OneHotEncoder"
+    ],
+    "dataset_files_generated": 7,
+    "visualizations_generated": 6,
+    "csv_reports_generated": 14,
+    "model_artifacts_generated": 2,
+    "validation_passed": true,
+    "sklearn_version": "1.10.0"
+}

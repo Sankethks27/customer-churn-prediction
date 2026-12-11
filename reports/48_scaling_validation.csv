@@ -1,0 +1,7 @@
+Feature,Mean,Standard_Deviation
+num__tenure,-1.0089353720413208e-17,0.9999999999999999
+num__MonthlyCharges,-2.402527354673395e-16,1.0
+num__TotalCharges,2.5223384301033022e-17,1.0
+num__TotalServices,-1.0341587563423538e-16,0.9999999999999998
+num__AverageMonthlySpend,-2.2196578184909058e-16,1.0
+num__MonthlyChargeDifference,-1.0089353720413208e-17,0.9999999999999998

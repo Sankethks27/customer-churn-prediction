@@ -1,0 +1,11 @@
+Feature,Type,Description
+TotalServices,Numerical,Number of subscribed services
+AverageMonthlySpend,Numerical,Historical charges divided by tenure
+MonthlyChargeDifference,Numerical,Current charges minus historical average
+TenureGroup,Categorical,Customer lifecycle segment
+MonthlyChargeGroup,Categorical,Customer billing segment
+HasFamily,Categorical,Customer has partner or dependents
+HasSupportServices,Categorical,Customer has security or technical support
+HasStreamingServices,Categorical,Customer has TV or movie streaming
+IsAutomaticPayment,Categorical,Customer uses automatic payment
+IsLongTermContract,Categorical,Customer has annual or two-year contract

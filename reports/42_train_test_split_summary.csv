@@ -1,0 +1,4 @@
+Dataset,Total_Customers,Retained_Customers,Churned_Customers,Churn_Rate
+Original,7043,5174,1869,26.536987079369588
+Training,5634,4139,1495,26.53532126375577
+Testing,1409,1035,374,26.54364797728886

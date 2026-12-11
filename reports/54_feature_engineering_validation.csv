@@ -1,0 +1,12 @@
+Check,Passed
+Training dataset row count,True
+Testing dataset row count,True
+Engineered feature count,True
+Combined feature count,True
+Training missing values,True
+Testing missing values,True
+Training finite values,True
+Testing finite values,True
+Matching transformed feature names,True
+Pipeline serialization,True
+Implemented leakage prevention checks,True

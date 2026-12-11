@@ -96,12 +96,80 @@ billing preferences and support services.
 The findings represent associations rather
 than proven causal relationships.
 
+## Feature Engineering and Preprocessing
+
+The cleaned customer churn dataset was prepared
+for machine learning using reusable feature
+engineering and preprocessing pipelines.
+
+### Dataset Split
+
+| Dataset | Customers |
+|---|---:|
+| Original Dataset | 7,043 |
+| Training Dataset | 5,634 |
+| Testing Dataset | 1,409 |
+
+An 80:20 stratified train-test split was used
+with a random state of 42.
+
+### Feature Engineering
+
+Ten additional customer features were created
+from existing subscription, billing, household
+and account attributes.
+
+| Feature Stage | Count |
+|---|---:|
+| Original Features | 19 |
+| Engineered Features | 10 |
+| Combined Features | 29 |
+
+### Preprocessing
+
+- Median imputation for numerical features
+- Most frequent imputation for categorical features
+- StandardScaler
+- OneHotEncoder
+- ColumnTransformer
+- Reusable Scikit-learn pipelines
+
+### Class Imbalance
+
+Balanced class weights were calculated using
+the training dataset.
+
+Class imbalance handling will be evaluated
+during model training.
+
+### Data Leakage Prevention
+
+Preprocessing was fitted only on training data.
+The testing dataset is reserved for final
+model evaluation.
+
+### Visualizations
+
+![Train Test Distribution](images/27_train_test_distribution.png)
+
+![Numerical Scaling](images/30_numerical_scaling_comparison.png)
+
+![Feature Transformation](images/32_feature_transformation_comparison.png)
+
+### Reusable Source Code
+
+Feature engineering and preprocessing functions
+are maintained in src/feature_engineering.py.
+
+The same transformation logic will be reused
+during model training and deployment.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
 - [x] Day 2 - Data Cleaning
 - [x] Day 3 - Exploratory Data Analysis
-- [ ] Day 4 - Feature Engineering
+- [x] Day 4 - Feature Engineering
 - [ ] Day 5 - Logistic Regression
 - [ ] Day 6 - Advanced Classification
 - [ ] Day 7 - Hyperparameter Tuning
