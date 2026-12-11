@@ -1,0 +1,4 @@
+Model,True_Negatives,False_Positives,False_Negatives,True_Positives,Total_Customers
+Dummy Classifier,4139,0,1495,0,5634
+Logistic Regression,3740,399,697,798,5634
+Balanced Logistic Regression,3054,1085,312,1183,5634

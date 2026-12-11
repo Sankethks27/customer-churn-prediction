@@ -1,0 +1,4 @@
+Model,Class_Labels_Valid,Probability_Validation,Iterations,Iteration_Limit_Not_Reached
+Dummy Classifier,True,True,,True
+Logistic Regression,True,True,78.0,True
+Balanced Logistic Regression,True,True,77.0,True

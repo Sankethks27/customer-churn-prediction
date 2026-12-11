@@ -164,13 +164,91 @@ are maintained in src/feature_engineering.py.
 The same transformation logic will be reused
 during model training and deployment.
 
+## Baseline Machine Learning Models
+
+Three classification models were developed
+to establish baseline customer churn prediction
+performance.
+
+### Models
+
+| Model | Purpose |
+|---|---|
+| Dummy Classifier | Minimum performance benchmark |
+| Logistic Regression | Standard classification baseline |
+| Balanced Logistic Regression | Class imbalance evaluation |
+
+### Model Training Strategy
+
+- Stratified five-fold cross-validation
+- Random state of 42
+- Reusable feature engineering pipelines
+- Fold-specific preprocessing
+- Out-of-fold probability predictions
+- Fixed classification threshold of 0.50
+
+### Model Evaluation
+
+The models were evaluated using Accuracy,
+Precision, Recall, F1 Score, Balanced Accuracy,
+ROC-AUC and Average Precision.
+
+Additional probability-based metrics were
+calculated using out-of-fold predictions.
+
+### Model Performance
+
+Detailed model performance results are available in:
+
+- reports/59_cross_validation_summary.csv
+- reports/61_oof_model_evaluation.csv
+- reports/67_baseline_model_ranking.csv
+
+### Model Comparison
+
+![Model Performance](images/37_model_performance_comparison.png)
+
+### Confusion Matrices
+
+![Confusion Matrices](images/34_confusion_matrix_comparison.png)
+
+### ROC Curve
+
+![ROC Curve](images/35_roc_curve_comparison.png)
+
+### Precision-Recall Curve
+
+![Precision Recall Curve](images/36_precision_recall_comparison.png)
+
+### Model Interpretation
+
+![Logistic Regression Coefficients](images/39_logistic_regression_coefficients.png)
+
+### Customer Risk Segmentation
+
+![Customer Risk Segments](images/41_customer_risk_segments.png)
+
+### Data Leakage Prevention
+
+All preprocessing transformations were fitted
+independently within each cross-validation
+training fold.
+
+The held-out testing dataset is reserved for
+final model evaluation.
+
+### Model Artifacts
+
+Trained model pipelines are generated locally
+by executing the Day 5 notebook.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
 - [x] Day 2 - Data Cleaning
 - [x] Day 3 - Exploratory Data Analysis
 - [x] Day 4 - Feature Engineering
-- [ ] Day 5 - Logistic Regression
+- [x] Day 5 - Logistic Regression
 - [ ] Day 6 - Advanced Classification
 - [ ] Day 7 - Hyperparameter Tuning
 - [ ] Day 8 - Model Evaluation

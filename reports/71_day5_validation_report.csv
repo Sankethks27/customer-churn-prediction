@@ -1,0 +1,16 @@
+Validation,Passed
+Training customer count,True
+Original feature count,True
+Cross-validation fold count,True
+Complete validation coverage,True
+Model count,True
+Model-fold evaluation count,True
+Valid out-of-fold probabilities,True
+Finite cross-validation metrics,True
+Model iteration limit checks,True
+Coefficient alignment,True
+Model serialization predictions,True
+Model serialization probabilities,True
+Unique customer predictions,True
+Customer prediction count,True
+Risk segment coverage,True
