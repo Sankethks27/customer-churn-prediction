@@ -1,0 +1,8 @@
+Metric,Before_Cleaning,After_Cleaning
+Total Rows,7043,7043
+Total Columns,21,21
+Unique Customers,7043,7043
+Duplicate Rows,0,0
+Explicit Missing Values,0,0
+Invalid TotalCharges,11,0
+Hidden Blank Values,11,0

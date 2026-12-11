@@ -26,10 +26,29 @@ https://www.kaggle.com/datasets/blastchar/telco-customer-churn
 Python, Pandas, NumPy, Matplotlib, Seaborn,
 Scikit-learn, XGBoost, SHAP, Streamlit and GitHub.
 
+## Data Cleaning
+
+The raw IBM Telco Customer Churn dataset
+was cleaned and validated using Pandas.
+
+Key preprocessing operations:
+
+- Standardized text values.
+- Resolved 11 hidden missing TotalCharges values.
+- Converted TotalCharges into numerical format.
+- Validated customer identifiers and duplicates.
+- Validated categorical and numerical features.
+- Verified service-related business rules.
+- Encoded the target variable into binary values.
+
+The cleaned dataset contains 7,043 customer
+records and 21 columns, with no missing values
+or duplicate records.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
-- [ ] Day 2 - Data Cleaning
+- [x] Day 2 - Data Cleaning
 - [ ] Day 3 - Exploratory Data Analysis
 - [ ] Day 4 - Feature Engineering
 - [ ] Day 5 - Logistic Regression

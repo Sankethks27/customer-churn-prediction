@@ -1,0 +1,3 @@
+Churn_Status,Encoded_Value,Before_Cleaning,After_Cleaning,Difference
+Retained,0,5174,5174,0
+Churned,1,1869,1869,0
