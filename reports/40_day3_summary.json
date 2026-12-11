@@ -1,0 +1,25 @@
+{
+    "total_customers": 7043,
+    "retained_customers": 5174,
+    "churned_customers": 1869,
+    "overall_churn_rate": 26.54,
+    "retention_rate": 73.46,
+    "highest_churn_contract": {
+        "category": "Month-to-month",
+        "churn_rate": 42.71
+    },
+    "highest_churn_internet_service": {
+        "category": "Fiber optic",
+        "churn_rate": 41.89
+    },
+    "highest_churn_payment_method": {
+        "category": "Electronic check",
+        "churn_rate": 45.29
+    },
+    "monthly_charges_associated_with_churn": 139130.85,
+    "numerical_features_analyzed": 3,
+    "categorical_features_analyzed": 16,
+    "visualizations_generated": 24,
+    "csv_reports_generated": 22,
+    "analysis_type": "Descriptive exploratory analysis"
+}

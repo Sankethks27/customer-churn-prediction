@@ -1,0 +1,8 @@
+Area,Observation,Recommendation,Priority
+Contract Type,Higher churn among monthly contracts,Evaluate longer-term contract incentives,High
+Customer Tenure,Higher churn among newer customers,Improve onboarding and early support,High
+Internet Service,Higher churn among fiber optic customers,Investigate pricing and service experience,High
+Payment Method,Higher churn among electronic check users,Evaluate billing friction and autopay incentives,Medium
+Technical Support,Higher churn without technical support,Evaluate targeted support service trials,High
+Online Security,Higher churn without online security,Test relevant security service bundles,Medium
+Monthly Charges,Higher average charges among churned customers,Evaluate pricing and plan suitability,High
