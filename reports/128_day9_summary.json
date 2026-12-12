@@ -18,5 +18,5 @@
     "threshold_changed": false,
     "csv_reports_generated": 3,
     "validation_passed": true,
-    "cloud_deployment_verified": false
+    "cloud_deployment_verified": true
 }

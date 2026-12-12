@@ -516,6 +516,10 @@ This application is an educational portfolio
 demonstration and is not intended for
 production customer management decisions.
 
+## Streamlit application URL
+
+https://nbu64ocqihjuk9kowbrhdt.streamlit.app/
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
@@ -526,7 +530,7 @@ production customer management decisions.
 - [x] Day 6 - Advanced Classification
 - [x] Day 7 - Hyperparameter Tuning
 - [x] Day 8 - Final Model Evaluation
-- [ ] Day 9 - Streamlit Deployment
+- [x] Day 9 - Streamlit Deployment
 - [ ] Day 10 - Portfolio Preparation
 
 ## Status
