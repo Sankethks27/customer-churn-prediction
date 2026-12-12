@@ -120,3 +120,34 @@ models/*.pkl
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw and generated datasets
+data/raw/
+data/processed/
+data/features/
+data/predictions/
+
+# Generated binary model artifacts
+models/*.joblib
+models/*.pkl
+
+# Customer sample records
+models/sample_customer_input.json
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db

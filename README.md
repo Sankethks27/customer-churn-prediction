@@ -378,6 +378,75 @@ evaluation and future application deployment.
 
 The held-out test dataset remains unused.
 
+## Final Model Evaluation
+
+The selected classification model was evaluated
+using an independent held-out testing dataset
+containing 1,409 customers.
+
+The classification model and decision threshold
+were frozen before independent evaluation.
+
+### Final Classification Performance
+
+![Final Model Performance](images/67_final_model_test_performance.png)
+
+### Confusion Matrix
+
+![Final Confusion Matrix](images/68_final_test_confusion_matrix.png)
+
+### Classification Threshold Comparison
+
+![Threshold Comparison](images/69_test_threshold_comparison.png)
+
+### ROC Curve
+
+![ROC Curve](images/70_final_test_roc_curve.png)
+
+### Precision-Recall Curve
+
+![Precision Recall Curve](images/71_final_test_precision_recall_curve.png)
+
+### Probability Calibration
+
+![Calibration Curve](images/74_final_model_calibration_curve.png)
+
+### Model Feature Importance
+
+![Feature Importance](images/75_final_model_feature_importance.png)
+
+### Customer Risk Segmentation
+
+![Customer Risk Segmentation](images/76_customer_risk_segment_distribution.png)
+
+### Customer Churn Lift Analysis
+
+![Lift Chart](images/78_customer_churn_decile_lift.png)
+
+### Cumulative Gains Analysis
+
+![Gains Chart](images/79_customer_churn_cumulative_gains.png)
+
+### Final Evaluation Reports
+
+- reports/110_final_test_model_performance.csv
+- reports/111_final_classification_report.csv
+- reports/114_permutation_feature_importance.csv
+- reports/115_customer_risk_segmentation.csv
+- reports/116_customer_lift_gains_analysis.csv
+- reports/121_business_performance_summary.csv
+- reports/122_business_recommendations.csv
+- reports/124_day8_summary.json
+
+### Deployment Preparation
+
+The final classification pipeline and deployment
+metadata have been prepared for an interactive
+Streamlit customer churn prediction application.
+
+The independent testing dataset was not used
+for model training or threshold optimization.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
@@ -387,7 +456,7 @@ The held-out test dataset remains unused.
 - [x] Day 5 - Logistic Regression
 - [x] Day 6 - Advanced Classification
 - [x] Day 7 - Hyperparameter Tuning
-- [ ] Day 8 - Final Model Evaluation
+- [x] Day 8 - Final Model Evaluation
 - [ ] Day 9 - Streamlit Deployment
 - [ ] Day 10 - Portfolio Preparation
 

@@ -1,0 +1,5 @@
+Prediction_Outcome,Customers,Customer_Share
+True Positive,268,0.19020581973030518
+True Negative,815,0.5784244144783535
+False Positive,220,0.15613910574875797
+False Negative,106,0.07523066004258339

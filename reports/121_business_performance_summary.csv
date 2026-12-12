@@ -1,0 +1,10 @@
+Business_Metric,Value
+Total Testing Customers,1409.0
+Actual Churners,374.0
+Customers Flagged for Review,488.0
+Actual Churners Identified,268.0
+Missed Churners,106.0
+Non-Churners Flagged,220.0
+Churner Capture Rate,0.7165775401069518
+Retention Targeting Precision,0.5491803278688525
+Top Decile Lift,2.832214510562445
