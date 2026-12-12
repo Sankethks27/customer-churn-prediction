@@ -151,3 +151,27 @@ models/sample_customer_input.json
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Ignore generated model artifacts
+models/*.joblib
+models/*.pkl
+
+# Allow the final deployment model
+!models/final_churn_model.joblib
+
+# Allow deployment configuration
+!models/deployment_metadata.json
+!models/input_schema.json
+!models/batch_prediction_template.csv
+
+# Keep private customer data excluded
+data/raw/
+data/processed/
+data/features/
+data/predictions/
+
+models/sample_customer_input.json
+
+# Ignore credentials
+.env
+.streamlit/secrets.toml

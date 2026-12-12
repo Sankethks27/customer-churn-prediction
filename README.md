@@ -447,6 +447,75 @@ Streamlit customer churn prediction application.
 The independent testing dataset was not used
 for model training or threshold optimization.
 
+## Interactive Streamlit Application
+
+An interactive machine learning application
+was developed to provide customer churn
+predictions using the frozen final model.
+
+### Application Features
+
+- Individual customer churn prediction
+- Batch CSV prediction
+- Input validation
+- Probability-based risk segmentation
+- Optimized classification threshold
+- Retention recommendations
+- Downloadable prediction results
+- Independent model performance visualization
+
+### Application Home Page
+
+![Home Page](images/82_streamlit_home_page.png)
+
+### Customer Input Form
+
+![Customer Input](images/83_streamlit_customer_input.png)
+
+### Batch Prediction
+
+![Batch Predictions](images/87_streamlit_batch_results.png)
+
+### Model Performance
+
+![Model Performance](images/88_streamlit_model_performance.png)
+
+### Run Application Locally
+
+Install the project dependencies:
+
+    python -m pip install -r requirements.txt
+
+Launch the application:
+
+    python -m streamlit run app.py
+
+### Automated Testing
+
+    python -m unittest discover -s tests -v
+
+### Deployment Artifacts
+
+- models/final_churn_model.joblib
+- models/deployment_metadata.json
+- models/input_schema.json
+- models/batch_prediction_template.csv
+
+### Deployment Validation
+
+The deployment pipeline was validated for
+model integrity, input schema consistency,
+prediction consistency and risk segmentation.
+
+No model retraining or classification threshold
+optimization was performed during deployment.
+
+### Disclaimer
+
+This application is an educational portfolio
+demonstration and is not intended for
+production customer management decisions.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding

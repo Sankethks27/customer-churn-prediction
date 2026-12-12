@@ -1,0 +1,7 @@
+Test,Passed,Message
+Missing Feature,True,Missing features: ['gender']
+Negative Monthly Charges,True,MonthlyCharges cannot contain negative values.
+Invalid Contract,True,Invalid category in Contract.
+Unexpected Feature,True,Unexpected features: ['Unknown_Feature']
+Missing Numeric Value,True,Invalid numeric values in TotalCharges.
+Empty Input,True,Customer input is empty.

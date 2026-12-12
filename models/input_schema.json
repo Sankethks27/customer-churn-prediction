@@ -1,0 +1,161 @@
+{
+    "gender": {
+        "type": "categorical",
+        "options": [
+            "Female",
+            "Male"
+        ],
+        "default": "Male"
+    },
+    "SeniorCitizen": {
+        "type": "numeric",
+        "integer": true,
+        "minimum": 0.0,
+        "maximum": 1.0,
+        "default": 0.0
+    },
+    "Partner": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "Dependents": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "tenure": {
+        "type": "numeric",
+        "integer": true,
+        "minimum": 0.0,
+        "maximum": 72.0,
+        "default": 29.0
+    },
+    "PhoneService": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "Yes"
+        ],
+        "default": "Yes"
+    },
+    "MultipleLines": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No phone service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "InternetService": {
+        "type": "categorical",
+        "options": [
+            "DSL",
+            "Fiber optic",
+            "No"
+        ],
+        "default": "Fiber optic"
+    },
+    "OnlineSecurity": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "OnlineBackup": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "DeviceProtection": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "TechSupport": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "StreamingTV": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "StreamingMovies": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "No internet service",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "Contract": {
+        "type": "categorical",
+        "options": [
+            "Month-to-month",
+            "One year",
+            "Two year"
+        ],
+        "default": "Month-to-month"
+    },
+    "PaperlessBilling": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "Yes"
+        ],
+        "default": "Yes"
+    },
+    "PaymentMethod": {
+        "type": "categorical",
+        "options": [
+            "Bank transfer (automatic)",
+            "Credit card (automatic)",
+            "Electronic check",
+            "Mailed check"
+        ],
+        "default": "Electronic check"
+    },
+    "MonthlyCharges": {
+        "type": "numeric",
+        "integer": false,
+        "minimum": 18.4,
+        "maximum": 118.75,
+        "default": 70.5
+    },
+    "TotalCharges": {
+        "type": "numeric",
+        "integer": false,
+        "minimum": 0.0,
+        "maximum": 8684.8,
+        "default": 1394.925
+    }
+}
