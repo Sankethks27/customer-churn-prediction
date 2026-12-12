@@ -1,0 +1,11 @@
+Notebook,Markdown_Cells,Code_Cells,Python_Comments,Documentation_Present
+01_data_understanding.ipynb,28,26,78,True
+02_data_cleaning.ipynb,32,30,127,True
+03_exploratory_data_analysis.ipynb,52,45,137,True
+04_feature_engineering.ipynb,48,45,145,True
+05_logistic_regression.ipynb,52,49,160,True
+06_advanced_classification.ipynb,51,49,96,True
+07_hyperparameter_tuning.ipynb,56,54,49,True
+08_final_model_evaluation.ipynb,54,52,62,True
+09_deployment_validation.ipynb,23,21,13,True
+10_final_project_validation.ipynb,8,7,8,True

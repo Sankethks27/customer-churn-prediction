@@ -1,0 +1,12 @@
+Directory,Exists
+app,True
+data,True
+docs,True
+images,True
+models,True
+notebooks,True
+portfolio,True
+reports,True
+src,True
+tests,True
+.streamlit,True

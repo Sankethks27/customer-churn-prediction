@@ -1,0 +1,14 @@
+File,Exists,Size_Bytes,Passed
+app.py,True,21067,True
+app/__init__.py,True,144,True
+app/prediction.py,True,6823,True
+app/utilities.py,True,2396,True
+.streamlit/config.toml,True,233,True
+tests/test_prediction.py,True,3210,True
+models/final_churn_model.joblib,True,30014,True
+models/deployment_metadata.json,True,3307,True
+models/input_schema.json,True,3520,True
+models/batch_prediction_template.csv,True,348,True
+requirements.txt,True,721,True
+README.md,True,14048,True
+.gitignore,True,2526,True

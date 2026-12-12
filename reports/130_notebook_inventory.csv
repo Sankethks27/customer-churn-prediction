@@ -1,0 +1,11 @@
+Notebook,Exists
+01_data_understanding.ipynb,True
+02_data_cleaning.ipynb,True
+03_exploratory_data_analysis.ipynb,True
+04_feature_engineering.ipynb,True
+05_logistic_regression.ipynb,True
+06_advanced_classification.ipynb,True
+07_hyperparameter_tuning.ipynb,True
+08_final_model_evaluation.ipynb,True
+09_deployment_validation.ipynb,True
+10_final_project_validation.ipynb,True

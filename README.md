@@ -1,131 +1,309 @@
 # Customer Churn Prediction
 
-## Project Overview
+### End-to-End Machine Learning and Customer Retention Analytics
 
-An end-to-end machine learning project focused
-on predicting customer churn in the
-telecommunications industry.
+![Python](https://img.shields.io/badge/Python-3.14.3-blue?logo=python)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.10.0-orange?logo=scikitlearn)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.68.0-red?logo=streamlit)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Classification-green)
+![Model](https://img.shields.io/badge/Model-AdaBoost-purple)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-## Objectives
+---
 
-- Analyze customer purchasing and service behaviour.
+## 1. Project Overview
+
+An end-to-end Data Science and Machine Learning project
+designed to predict customer churn in the telecommunications
+industry and support proactive customer retention decisions.
+
+The project demonstrates the complete machine learning
+lifecycle, including data understanding, data cleaning,
+exploratory data analysis, feature engineering, classification
+modeling, hyperparameter optimization, independent model
+evaluation, application development and cloud deployment.
+
+The final tuned AdaBoost classifier achieved a test ROC-AUC
+of 0.8396 and recall of 71.66% using an optimized
+classification threshold of 0.45.
+
+---
+
+## 2. Live Application
+
+### Launch the Interactive Streamlit Application
+
+[![Open Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://nbu64ocqihjuk9kowbrhdt.streamlit.app/)
+
+The application allows users to predict customer churn,
+analyze customer risk and generate suggested retention actions.
+
+### Application Preview
+
+![Streamlit Application](images/82_streamlit_home_page.png)
+
+---
+
+## 3. Business Problem
+
+Customer churn is a significant challenge for
+subscription-based businesses.
+
+Losing existing customers can:
+
+- Reduce recurring revenue.
+- Increase customer acquisition costs.
+- Affect long-term profitability.
+- Reduce customer lifetime value.
+- Increase competitive pressure.
+
+The objective of this project is to identify customers
+who may be at risk of discontinuing their services and
+support proactive, data-driven retention strategies.
+
+---
+
+## 4. Project Objectives
+
+- Understand customer demographics and service behavior.
 - Identify factors associated with customer churn.
-- Develop and evaluate classification models.
-- Explain machine learning predictions.
-- Build an interactive Streamlit application.
+- Perform comprehensive data cleaning and validation.
+- Develop reusable feature engineering pipelines.
+- Compare baseline and advanced classification models.
+- Optimize machine learning hyperparameters.
+- Optimize the classification decision threshold.
+- Evaluate the final model using independent test data.
+- Develop an interactive prediction application.
+- Deploy the application using Streamlit Community Cloud.
+- Implement automated testing and model integrity checks.
+- Translate analytical findings into business recommendations.
 
-## Dataset
+---
 
-IBM Telco Customer Churn
+## 5. Dataset
 
-Source:
-https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+### IBM Telco Customer Churn Dataset
 
-## Technologies
+**Dataset Source:**
 
-Python, Pandas, NumPy, Matplotlib, Seaborn,
-Scikit-learn, XGBoost, SHAP, Streamlit and GitHub.
+[Kaggle – Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
-## Data Cleaning
+### Dataset Overview
 
-The raw IBM Telco Customer Churn dataset
-was cleaned and validated using Pandas.
-
-Key preprocessing operations:
-
-- Standardized text values.
-- Resolved 11 hidden missing TotalCharges values.
-- Converted TotalCharges into numerical format.
-- Validated customer identifiers and duplicates.
-- Validated categorical and numerical features.
-- Verified service-related business rules.
-- Encoded the target variable into binary values.
-
-The cleaned dataset contains 7,043 customer
-records and 21 columns, with no missing values
-or duplicate records.
-
-## Exploratory Data Analysis
-
-Exploratory data analysis was performed using
-Pandas, Matplotlib, Seaborn and SciPy.
-
-### Key Findings
-
-| Metric | Value |
+| Attribute | Value |
 |---|---:|
 | Total Customers | 7,043 |
 | Retained Customers | 5,174 |
 | Churned Customers | 1,869 |
 | Overall Churn Rate | 26.54% |
+| Customer Retention Rate | 73.46% |
+| Original Dataset Columns | 21 |
+| Original Input Features | 19 |
+| Engineered Features | 10 |
+| Combined Features Before Encoding | 29 |
+| Training Customers | 5,634 |
+| Testing Customers | 1,409 |
+| Train-Test Split | 80:20 |
+| Target Variable | Churn |
+| Problem Type | Binary Classification |
 
-### Major Churn Associations
+### Feature Categories
 
-- Month-to-month contracts
-- Shorter customer tenure
-- Fiber optic internet service
-- Electronic check payment method
-- Lack of technical support
-- Lack of online security
-- Higher monthly charges
+The dataset contains information related to:
 
-### Statistical Analysis
+- Customer demographics
+- Household characteristics
+- Customer tenure
+- Telephone services
+- Internet services
+- Security services
+- Technical support
+- Streaming services
+- Contract information
+- Billing preferences
+- Payment methods
+- Monthly and total charges
 
-- Pearson correlation
-- Chi-square tests
-- Cramer's V
-- Mann-Whitney U tests
+The customerID column is excluded from model training.
 
-### Visualizations
+---
+
+## 6. Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python 3.14.3 |
+| Data Manipulation | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Statistical Analysis | SciPy |
+| Machine Learning | Scikit-learn |
+| Final Classification Model | AdaBoost |
+| Hyperparameter Optimization | GridSearchCV, RandomizedSearchCV |
+| Model Interpretation | Feature Importance, Permutation Importance |
+| Model Serialization | Joblib |
+| Application Development | Streamlit |
+| Cloud Deployment | Streamlit Community Cloud |
+| Development Environment | VS Code, Jupyter Notebook |
+| Version Control | Git, GitHub |
+| Automated Testing | unittest |
+| Documentation | Markdown, Mermaid |
+
+---
+
+## 7. End-to-End Project Architecture
+
+```mermaid
+flowchart TD
+    A[IBM Telco Customer Churn Dataset]
+    A --> B[Data Understanding]
+    B --> C[Data Cleaning and Validation]
+    C --> D[Exploratory Data Analysis]
+    D --> E[Feature Engineering]
+    E --> F[Stratified Train-Test Split]
+    F --> G[Baseline Classification Models]
+    G --> H[Advanced Classification Models]
+    H --> I[Hyperparameter Optimization]
+    I --> J[Classification Threshold Optimization]
+    J --> K[Independent Test Evaluation]
+    K --> L[Final Tuned AdaBoost Pipeline]
+    L --> M[Model Serialization]
+    M --> N[Streamlit Application]
+    N --> O[Single Customer Prediction]
+    N --> P[Batch Customer Prediction]
+    O --> Q[Customer Risk Assessment]
+    P --> Q
+    Q --> R[Retention Recommendations]
+```
+
+---
+
+## 8. Data Understanding and Data Cleaning
+
+The raw customer churn dataset was inspected and
+validated using Pandas.
+
+### Data Quality Operations
+
+- Dataset shape and structure inspection
+- Data type validation
+- Missing value analysis
+- Duplicate record detection
+- Customer identifier validation
+- Text whitespace standardization
+- Categorical feature validation
+- Numerical feature validation
+- Service-related business rule validation
+- Outlier analysis
+- Binary target encoding
+
+### Key Data Cleaning Results
+
+- Resolved 11 hidden missing values in TotalCharges.
+- Converted TotalCharges into numerical format.
+- Standardized categorical text values.
+- Validated customer identifiers.
+- Verified service-related business rules.
+- Preserved the original customer population.
+- Encoded the churn target into binary values.
+
+### Final Dataset Quality
+
+| Quality Metric | Result |
+|---|---:|
+| Customer Records | 7,043 |
+| Dataset Columns | 21 |
+| Missing Values | 0 |
+| Duplicate Records | 0 |
+
+![Data Cleaning Comparison](images/02_data_cleaning_comparison.png)
+
+---
+
+## 9. Exploratory Data Analysis
+
+Exploratory data analysis was performed to understand
+customer behavior, feature distributions and factors
+associated with customer churn.
+
+### Customer Churn Distribution
+
+| Customer Status | Customers | Percentage |
+|---|---:|---:|
+| Retained | 5,174 | 73.46% |
+| Churned | 1,869 | 26.54% |
+| Total | 7,043 | 100% |
+
+### Key Business Findings
+
+The exploratory analysis identified higher churn
+associations among customers with:
+
+1. Month-to-month contracts.
+2. Shorter customer tenure.
+3. Fiber optic internet subscriptions.
+4. Electronic check payment methods.
+5. No technical support services.
+6. No online security services.
+7. Higher monthly charges.
+
+These findings represent statistical associations
+rather than proven causal relationships.
+
+### Churn by Contract Type
 
 ![Churn by Contract](images/07_churn_by_contract.png)
 
+Month-to-month customers represent an important
+segment for further customer retention analysis.
+
+### Churn by Customer Tenure
+
 ![Churn by Tenure](images/18_churn_by_tenure_group.png)
+
+Customers with shorter tenure require additional
+investigation into onboarding and early customer experience.
+
+### Feature Correlation Analysis
 
 ![Correlation Heatmap](images/23_correlation_heatmap.png)
 
+### High Churn Customer Segments
+
 ![High Churn Segments](images/26_high_churn_segments.png)
 
-### Business Recommendations
+### Statistical Analysis
 
-The exploratory findings support further
-investigation into customer onboarding,
-contract incentives, service experience,
-billing preferences and support services.
+The project includes:
 
-The findings represent associations rather
-than proven causal relationships.
+- Pearson correlation analysis
+- Chi-square independence tests
+- Cramer's V association analysis
+- Mann-Whitney U tests
 
-## Feature Engineering and Preprocessing
+Statistical analysis was used to investigate relationships
+between customer characteristics and churn outcomes.
 
-The cleaned customer churn dataset was prepared
-for machine learning using reusable feature
-engineering and preprocessing pipelines.
+---
 
-### Dataset Split
+## 10. Feature Engineering and Preprocessing
 
-| Dataset | Customers |
-|---|---:|
-| Original Dataset | 7,043 |
-| Training Dataset | 5,634 |
-| Testing Dataset | 1,409 |
+Reusable feature engineering and preprocessing
+pipelines were developed to ensure consistent
+transformations during training and deployment.
 
-An 80:20 stratified train-test split was used
-with a random state of 42.
-
-### Feature Engineering
-
-Ten additional customer features were created
-from existing subscription, billing, household
-and account attributes.
+### Feature Engineering Summary
 
 | Feature Stage | Count |
 |---|---:|
-| Original Features | 19 |
-| Engineered Features | 10 |
-| Combined Features | 29 |
+| Original Input Features | 19 |
+| Additional Engineered Features | 10 |
+| Combined Features Before Encoding | 29 |
 
-### Preprocessing
+Engineered features were derived from customer
+subscription, billing, household and account attributes.
+
+### Preprocessing Techniques
 
 - Median imputation for numerical features
 - Most frequent imputation for categorical features
@@ -133,44 +311,48 @@ and account attributes.
 - OneHotEncoder
 - ColumnTransformer
 - Reusable Scikit-learn pipelines
+- Training-derived categorical validation
+- Class imbalance evaluation
 
-### Class Imbalance
+### Train-Test Split
 
-Balanced class weights were calculated using
-the training dataset.
+| Dataset | Customers |
+|---|---:|
+| Training Dataset | 5,634 |
+| Testing Dataset | 1,409 |
+| Total | 7,043 |
 
-Class imbalance handling will be evaluated
-during model training.
+**Split Strategy:** Stratified 80:20
 
-### Data Leakage Prevention
-
-Preprocessing was fitted only on training data.
-The testing dataset is reserved for final
-model evaluation.
-
-### Visualizations
+**Random State:** 42
 
 ![Train Test Distribution](images/27_train_test_distribution.png)
 
+### Numerical Feature Scaling
+
 ![Numerical Scaling](images/30_numerical_scaling_comparison.png)
+
+### Feature Transformation
 
 ![Feature Transformation](images/32_feature_transformation_comparison.png)
 
-### Reusable Source Code
+### Data Leakage Prevention
 
-Feature engineering and preprocessing functions
-are maintained in src/feature_engineering.py.
+- The training and testing datasets were separated.
+- Preprocessing was fitted on training data only.
+- Cross-validation used fold-specific preprocessing.
+- Hyperparameter selection used development data.
+- Threshold selection used development out-of-fold predictions.
+- The independent test dataset was reserved for final evaluation.
 
-The same transformation logic will be reused
-during model training and deployment.
+---
 
-## Baseline Machine Learning Models
+## 11. Machine Learning Model Development
 
-Three classification models were developed
-to establish baseline customer churn prediction
-performance.
+A total of 11 baseline and advanced classification
+models were evaluated.
 
-### Models
+### Baseline Classification Models
 
 | Model | Purpose |
 |---|---|
@@ -178,77 +360,7 @@ performance.
 | Logistic Regression | Standard classification baseline |
 | Balanced Logistic Regression | Class imbalance evaluation |
 
-### Model Training Strategy
-
-- Stratified five-fold cross-validation
-- Random state of 42
-- Reusable feature engineering pipelines
-- Fold-specific preprocessing
-- Out-of-fold probability predictions
-- Fixed classification threshold of 0.50
-
-### Model Evaluation
-
-The models were evaluated using Accuracy,
-Precision, Recall, F1 Score, Balanced Accuracy,
-ROC-AUC and Average Precision.
-
-Additional probability-based metrics were
-calculated using out-of-fold predictions.
-
-### Model Performance
-
-Detailed model performance results are available in:
-
-- reports/59_cross_validation_summary.csv
-- reports/61_oof_model_evaluation.csv
-- reports/67_baseline_model_ranking.csv
-
-### Model Comparison
-
-![Model Performance](images/37_model_performance_comparison.png)
-
-### Confusion Matrices
-
-![Confusion Matrices](images/34_confusion_matrix_comparison.png)
-
-### ROC Curve
-
-![ROC Curve](images/35_roc_curve_comparison.png)
-
-### Precision-Recall Curve
-
-![Precision Recall Curve](images/36_precision_recall_comparison.png)
-
-### Model Interpretation
-
-![Logistic Regression Coefficients](images/39_logistic_regression_coefficients.png)
-
-### Customer Risk Segmentation
-
-![Customer Risk Segments](images/41_customer_risk_segments.png)
-
-### Data Leakage Prevention
-
-All preprocessing transformations were fitted
-independently within each cross-validation
-training fold.
-
-The held-out testing dataset is reserved for
-final model evaluation.
-
-### Model Artifacts
-
-Trained model pipelines are generated locally
-by executing the Day 5 notebook.
-
-## Advanced Classification and Ensemble Learning
-
-Eight advanced machine learning models were
-developed to improve and compare customer
-churn prediction performance.
-
-### Advanced Models
+### Advanced Classification Models
 
 | Model | Algorithm Category |
 |---|---|
@@ -261,65 +373,41 @@ churn prediction performance.
 | AdaBoost | Adaptive Boosting |
 | Extra Trees | Randomized Tree Ensemble |
 
-### Evaluation Strategy
+### Model Evaluation Strategy
 
 - Stratified five-fold cross-validation
 - Random state of 42
 - Reusable preprocessing pipelines
 - Out-of-fold probability predictions
-- ROC-AUC as the primary ranking metric
+- ROC-AUC based model ranking
 - Generalization gap analysis
+- Multiple classification metrics
 
-### Combined Model Comparison
+### Baseline Model Comparison
 
-Eleven classification models were evaluated,
-including three baseline models and eight
-advanced classification models.
+![Baseline Model Performance](images/37_model_performance_comparison.png)
 
-![Model Ranking](images/42_combined_model_roc_auc_ranking.png)
+### Combined Model Ranking
+
+![Combined Model Ranking](images/42_combined_model_roc_auc_ranking.png)
 
 ### Model Performance Heatmap
 
 ![Performance Heatmap](images/48_combined_model_performance_heatmap.png)
 
-### ROC Curve Comparison
+### Advanced Model ROC Curves
 
 ![ROC Curves](images/46_advanced_model_roc_curves.png)
 
-### Precision-Recall Comparison
+### Precision-Recall Curves
 
-![Precision Recall](images/47_advanced_model_precision_recall_curves.png)
+![Precision Recall Curves](images/47_advanced_model_precision_recall_curves.png)
 
-### Feature Importance
+---
 
-![Random Forest Importance](images/50_random_forest_feature_importance.png)
+## 12. Hyperparameter Optimization
 
-![Gradient Boosting Importance](images/51_gradient_boosting_feature_importance.png)
-
-### Customer Risk Segmentation
-
-![Customer Risk Segments](images/53_advanced_model_customer_risk_segments.png)
-
-### Evaluation Reports
-
-- reports/76_advanced_cv_summary.csv
-- reports/78_combined_model_performance.csv
-- reports/86_combined_model_ranking.csv
-- reports/87_hyperparameter_tuning_shortlist.csv
-
-### Hyperparameter Tuning
-
-Three leading advanced classification models
-and Logistic Regression were shortlisted
-for hyperparameter optimization.
-
-The held-out test dataset remains reserved
-for final model evaluation.
-
-## Hyperparameter Tuning and Model Optimization
-
-Four classification models shortlisted during
-the advanced classification stage were optimized
+Four shortlisted classification models were optimized
 using cross-validated hyperparameter searches.
 
 ### Optimization Techniques
@@ -330,78 +418,141 @@ using cross-validated hyperparameter searches.
 - ROC-AUC based model selection
 - Classification threshold optimization
 
-### Tuned Versus Untuned Performance
+### Tuned Versus Untuned Model Performance
 
 ![Tuned Model Comparison](images/54_tuned_vs_untuned_roc_auc.png)
 
 ### Hyperparameter Optimization Improvement
 
-![Tuning Improvement](images/55_hyperparameter_tuning_improvement.png)
-
-### Optimized Model Performance
-
-![Performance Heatmap](images/58_tuned_model_performance_heatmap.png)
+![Hyperparameter Improvement](images/55_hyperparameter_tuning_improvement.png)
 
 ### Final Model Candidate Ranking
 
 ![Final Model Ranking](images/63_final_model_candidate_ranking.png)
 
-### Classification Threshold Optimization
+---
 
-The classification threshold was selected using
+## 13. Final Selected Model
+
+The tuned AdaBoost classifier was selected as the
+final customer churn prediction model.
+
+### Final Model Configuration
+
+| Parameter | Value |
+|---|---|
+| Model | AdaBoost |
+| Configuration | Tuned |
+| Number of Estimators | 200 |
+| Learning Rate | 0.5 |
+| Random State | 42 |
+| Cross-Validation | Stratified 5-Fold |
+| Default Classification Threshold | 0.50 |
+| Optimized Classification Threshold | 0.45 |
+| Threshold Selection Metric | F1 Score |
+| Development ROC-AUC | 0.8475 |
+| Development F1 Score | 0.6372 |
+| Training Customers | 5,634 |
+| Testing Customers | 1,409 |
+| Raw Input Features | 19 |
+| Scikit-learn Version | 1.10.0 |
+| Python Version | 3.14.3 |
+
+The final model and optimized classification threshold
+were frozen before independent test evaluation.
+
+---
+
+## 14. Classification Threshold Optimization
+
+The classification threshold was optimized using
 development out-of-fold predictions and F1 Score.
+
+### Selected Classification Threshold
+
+**0.45**
 
 ![Threshold Optimization](images/64_classification_threshold_optimization.png)
 
-### Confusion Matrix Comparison
+### Independent Test Threshold Comparison
 
-![Threshold Comparison](images/65_threshold_confusion_matrix_comparison.png)
+| Metric | Default (0.50) | Optimized (0.45) |
+|---|---:|---:|
+| Accuracy | 79.99% | 76.86% |
+| Balanced Accuracy | 71.78% | 75.20% |
+| Precision | 64.65% | 54.92% |
+| Recall | 54.28% | 71.66% |
+| F1 Score | 0.5901 | 0.6218 |
+| F2 Score | 0.5608 | 0.6754 |
+| Specificity | 89.28% | 78.74% |
+| ROC-AUC | 0.8396 | 0.8396 |
+| True Positives | 203 | 268 |
+| True Negatives | 924 | 815 |
+| False Positives | 111 | 220 |
+| False Negatives | 171 | 106 |
+| Flagged Customers | 314 | 488 |
 
-### Customer Retention Trade-Off
+### Threshold Optimization Benefits
 
-![Retention Trade-Off](images/66_customer_retention_threshold_tradeoff.png)
+- Recall increased by 17.38 percentage points.
+- Identified 65 additional actual churners.
+- Reduced missed churners from 171 to 106.
+- Improved F1 Score from 0.5901 to 0.6218.
+- Increased the number of customers flagged for review.
+- Increased false positives from 111 to 220.
 
-### Model Optimization Reports
-
-- reports/96_best_hyperparameters.csv
-- reports/97_tuned_model_cv_summary.csv
-- reports/98_tuned_vs_untuned_comparison.csv
-- reports/103_final_model_candidate_ranking.csv
-- reports/104_classification_threshold_analysis.csv
-- reports/109_day7_summary.json
-
-### Final Model Preparation
-
-The selected model candidate and classification
-threshold have been saved for independent
-evaluation and future application deployment.
-
-The held-out test dataset remains unused.
-
-## Final Model Evaluation
-
-The selected classification model was evaluated
-using an independent held-out testing dataset
-containing 1,409 customers.
-
-The classification model and decision threshold
-were frozen before independent evaluation.
-
-### Final Classification Performance
-
-![Final Model Performance](images/67_final_model_test_performance.png)
-
-### Confusion Matrix
-
-![Final Confusion Matrix](images/68_final_test_confusion_matrix.png)
-
-### Classification Threshold Comparison
+The optimized threshold prioritizes churn detection
+while acknowledging the additional cost of false positives.
 
 ![Threshold Comparison](images/69_test_threshold_comparison.png)
 
+---
+
+## 15. Final Model Performance
+
+The final tuned AdaBoost classifier was evaluated using
+an independent held-out testing dataset containing
+1,409 customers.
+
+### Independent Test Results
+
+| Evaluation Metric | Test Result |
+|---|---:|
+| Accuracy | 76.86% |
+| Balanced Accuracy | 75.20% |
+| Precision | 54.92% |
+| Recall | 71.66% |
+| F1 Score | 0.6218 |
+| F2 Score | 0.6754 |
+| ROC-AUC | 0.8396 |
+| Average Precision | 0.6520 |
+| Specificity | 78.74% |
+| Brier Score | 0.1667 |
+| Log Loss | 0.5142 |
+| Matthews Correlation Coefficient | 0.4677 |
+
+### Performance Highlights
+
+- **ROC-AUC:** 0.8396
+- **Recall:** 71.66%
+- **Accuracy:** 76.86%
+- **F1 Score:** 0.6218
+- **Optimized Threshold:** 0.45
+
+![Final Model Performance](images/91_final_model_performance_summary.png)
+
+### Confusion Matrix
+
+| Actual / Predicted | Predicted Retained | Predicted Churn |
+|---|---:|---:|
+| Actual Retained | 815 | 220 |
+| Actual Churn | 106 | 268 |
+
+![Final Confusion Matrix](images/68_final_test_confusion_matrix.png)
+
 ### ROC Curve
 
-![ROC Curve](images/70_final_test_roc_curve.png)
+![Final ROC Curve](images/70_final_test_roc_curve.png)
 
 ### Precision-Recall Curve
 
@@ -415,124 +566,684 @@ were frozen before independent evaluation.
 
 ![Feature Importance](images/75_final_model_feature_importance.png)
 
-### Customer Risk Segmentation
-
-![Customer Risk Segmentation](images/76_customer_risk_segment_distribution.png)
-
 ### Customer Churn Lift Analysis
 
 ![Lift Chart](images/78_customer_churn_decile_lift.png)
 
 ### Cumulative Gains Analysis
 
-![Gains Chart](images/79_customer_churn_cumulative_gains.png)
+![Cumulative Gains](images/79_customer_churn_cumulative_gains.png)
 
-### Final Evaluation Reports
+---
 
-- reports/110_final_test_model_performance.csv
-- reports/111_final_classification_report.csv
-- reports/114_permutation_feature_importance.csv
-- reports/115_customer_risk_segmentation.csv
-- reports/116_customer_lift_gains_analysis.csv
-- reports/121_business_performance_summary.csv
-- reports/122_business_recommendations.csv
-- reports/124_day8_summary.json
+## 16. Customer Risk Segmentation
 
-### Deployment Preparation
+Customer churn probability estimates are translated
+into four illustrative customer risk categories.
 
-The final classification pipeline and deployment
-metadata have been prepared for an interactive
-Streamlit customer churn prediction application.
+| Risk Category | Probability Range | Recommended Action |
+|---|---|---|
+| Low Risk | Below 25% | Maintain regular engagement |
+| Medium Risk | 25% to below 50% | Review customer satisfaction |
+| High Risk | 50% to below 75% | Investigate service and contract concerns |
+| Very High Risk | 75% and above | Prioritize personalized retention review |
 
-The independent testing dataset was not used
-for model training or threshold optimization.
+![Customer Risk Segmentation](images/76_customer_risk_segment_distribution.png)
 
-## Interactive Streamlit Application
+The risk segmentation boundaries are separate from
+the optimized binary classification threshold of 0.45.
 
-An interactive machine learning application
-was developed to provide customer churn
-predictions using the frozen final model.
+These categories are illustrative business rules and
+require operational validation before production use.
+
+---
+
+## 17. Interactive Streamlit Application
+
+An interactive Streamlit application was developed
+to make the trained machine learning model accessible
+to technical and non-technical users.
 
 ### Application Features
 
 - Individual customer churn prediction
-- Batch CSV prediction
+- Batch customer prediction using CSV files
 - Input validation
-- Probability-based risk segmentation
-- Optimized classification threshold
-- Retention recommendations
+- Churn probability estimation
+- Optimized binary classification
+- Customer risk segmentation
+- Suggested retention actions
 - Downloadable prediction results
-- Independent model performance visualization
+- Model performance visualization
+- Reusable prediction functions
+- Frozen deployment model pipeline
 
 ### Application Home Page
 
 ![Home Page](images/82_streamlit_home_page.png)
 
-### Customer Input Form
+### Individual Customer Prediction
 
 ![Customer Input](images/83_streamlit_customer_input.png)
 
-### Batch Prediction
+### Batch Customer Prediction
 
-![Batch Predictions](images/87_streamlit_batch_results.png)
+![Batch Prediction](images/87_streamlit_batch_results.png)
 
-### Model Performance
+### Model Performance Dashboard
 
-![Model Performance](images/88_streamlit_model_performance.png)
+![Model Performance Dashboard](images/88_streamlit_model_performance.png)
 
-### Run Application Locally
+### Cloud Deployment
 
-Install the project dependencies:
+![Cloud Deployment](images/90_streamlit_cloud_deployment.png)
 
-    python -m pip install -r requirements.txt
+**Deployment Platform:** Streamlit Community Cloud
 
-Launch the application:
+**Live Application:**
 
-    python -m streamlit run app.py
+https://nbu64ocqihjuk9kowbrhdt.streamlit.app/
 
-### Automated Testing
+---
 
-    python -m unittest discover -s tests -v
+## 18. Application Architecture
 
-### Deployment Artifacts
+```mermaid
+flowchart TD
+    A[Business User] --> B[Streamlit Interface]
+    B --> C[Single Customer Input]
+    B --> D[Batch CSV Upload]
+    C --> E[Input Validation]
+    D --> E
+    E --> F[Feature Engineering Pipeline]
+    F --> G[Preprocessing Pipeline]
+    G --> H[Final AdaBoost Classifier]
+    H --> I[Churn Probability]
+    I --> J[Decision Threshold 0.45]
+    I --> K[Customer Risk Segmentation]
+    J --> L[Churn Classification]
+    K --> M[Retention Recommendations]
+    L --> N[Prediction Results]
+    M --> N
+    N --> O[Downloadable Output]
+```
 
-- models/final_churn_model.joblib
-- models/deployment_metadata.json
-- models/input_schema.json
-- models/batch_prediction_template.csv
+---
+
+## 19. Deployment Validation and Automated Testing
+
+The deployment pipeline was validated for model
+integrity, prediction consistency, input schema
+compatibility and customer risk segmentation.
 
 ### Deployment Validation
 
-The deployment pipeline was validated for
-model integrity, input schema consistency,
-prediction consistency and risk segmentation.
+| Validation Check | Result |
+|---|---|
+| Model Integrity | Passed |
+| Input Schema Validation | Passed |
+| Single Customer Prediction | Passed |
+| Batch Customer Prediction | Passed |
+| Invalid Input Validation | Passed |
+| Risk Boundary Validation | Passed |
+| Classification Threshold Preservation | Passed |
+| Cloud Deployment | Recorded as Verified |
+
+### Deployment Testing Summary
+
+| Test Category | Count |
+|---|---:|
+| Batch Test Customers | 20 |
+| Invalid Input Tests | 6 |
+| Risk Boundary Tests | 8 |
+| Day 9 Validation Checks | 12 |
 
 No model retraining or classification threshold
 optimization was performed during deployment.
 
-### Disclaimer
+### Automated Tests
 
-This application is an educational portfolio
-demonstration and is not intended for
-production customer management decisions.
+Run the automated prediction tests using:
 
-## Streamlit application URL
+```bash
+python -m unittest discover -s tests -v
+```
+
+### Model Governance
+
+- Frozen final model pipeline
+- SHA-256 model checksum verification
+- Dependency compatibility validation
+- Input schema validation
+- Consistent classification threshold
+- Reusable prediction functions
+- Independent test-set evaluation
+
+---
+
+## 20. Project Structure
+
+```text
+customer-churn-prediction/
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── app/
+│   ├── __init__.py
+│   ├── prediction.py
+│   └── utilities.py
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   ├── features/
+│   └── predictions/
+│
+├── docs/
+│   ├── executive_summary.md
+│   ├── model_card.md
+│   ├── data_dictionary.md
+│   ├── project_architecture.md
+│   ├── reproducibility.md
+│   └── interview_preparation.md
+│
+├── notebooks/
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   ├── 03_exploratory_data_analysis.ipynb
+│   ├── 04_feature_engineering.ipynb
+│   ├── 05_logistic_regression.ipynb
+│   ├── 06_advanced_classification.ipynb
+│   ├── 07_hyperparameter_tuning.ipynb
+│   ├── 08_final_model_evaluation.ipynb
+│   ├── 09_deployment_validation.ipynb
+│   └── 10_final_project_validation.ipynb
+│
+├── models/
+│   ├── final_churn_model.joblib
+│   ├── deployment_metadata.json
+│   ├── input_schema.json
+│   └── batch_prediction_template.csv
+│
+├── images/
+├── reports/
+│
+├── portfolio/
+│   ├── resume_project.md
+│   ├── linkedin_post.md
+│   └── project_presentation.md
+│
+├── src/
+│   └── feature_engineering.py
+│
+├── tests/
+│   └── test_prediction.py
+│
+├── app.py
+├── CHANGELOG.md
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+Raw datasets, intermediate data and local virtual
+environments are excluded from version control.
+
+---
+
+## 21. Project Notebooks
+
+| Day | Notebook | Description |
+|---|---|---|
+| 01 | [Data Understanding](notebooks/01_data_understanding.ipynb) | Dataset inspection and data quality analysis |
+| 02 | [Data Cleaning](notebooks/02_data_cleaning.ipynb) | Data cleaning and validation |
+| 03 | [Exploratory Data Analysis](notebooks/03_exploratory_data_analysis.ipynb) | Statistical and visual analysis |
+| 04 | [Feature Engineering](notebooks/04_feature_engineering.ipynb) | Reusable preprocessing pipelines |
+| 05 | [Logistic Regression](notebooks/05_logistic_regression.ipynb) | Baseline classification |
+| 06 | [Advanced Classification](notebooks/06_advanced_classification.ipynb) | Advanced models and ensemble learning |
+| 07 | [Hyperparameter Tuning](notebooks/07_hyperparameter_tuning.ipynb) | Model and threshold optimization |
+| 08 | [Final Model Evaluation](notebooks/08_final_model_evaluation.ipynb) | Independent test evaluation |
+| 09 | [Deployment Validation](notebooks/09_deployment_validation.ipynb) | Application and deployment testing |
+| 10 | [Final Project Validation](notebooks/10_final_project_validation.ipynb) | Final project audit and portfolio preparation |
+
+---
+
+## 22. Key Analytical Reports
+
+### Baseline Classification
+
+- [Cross-Validation Summary](reports/59_cross_validation_summary.csv)
+- [Out-of-Fold Model Evaluation](reports/61_oof_model_evaluation.csv)
+- [Baseline Model Ranking](reports/67_baseline_model_ranking.csv)
+
+### Advanced Classification
+
+- [Advanced Cross-Validation Summary](reports/76_advanced_cv_summary.csv)
+- [Combined Model Performance](reports/78_combined_model_performance.csv)
+- [Combined Model Ranking](reports/86_combined_model_ranking.csv)
+- [Hyperparameter Tuning Shortlist](reports/87_hyperparameter_tuning_shortlist.csv)
+
+### Hyperparameter Optimization
+
+- [Best Hyperparameters](reports/96_best_hyperparameters.csv)
+- [Tuned Model CV Summary](reports/97_tuned_model_cv_summary.csv)
+- [Tuned Versus Untuned Comparison](reports/98_tuned_vs_untuned_comparison.csv)
+- [Final Model Candidate Ranking](reports/103_final_model_candidate_ranking.csv)
+- [Classification Threshold Analysis](reports/104_classification_threshold_analysis.csv)
+
+### Final Model Evaluation
+
+- [Final Test Performance](reports/110_final_test_model_performance.csv)
+- [Final Classification Report](reports/111_final_classification_report.csv)
+- [Permutation Feature Importance](reports/114_permutation_feature_importance.csv)
+- [Customer Risk Segmentation](reports/115_customer_risk_segmentation.csv)
+- [Lift and Gains Analysis](reports/116_customer_lift_gains_analysis.csv)
+- [Business Performance Summary](reports/121_business_performance_summary.csv)
+- [Business Recommendations](reports/122_business_recommendations.csv)
+
+### Final Project Validation
+
+- [Directory Audit](reports/129_directory_audit.csv)
+- [Notebook Inventory](reports/130_notebook_inventory.csv)
+- [Notebook Documentation Audit](reports/131_notebook_documentation_audit.csv)
+- [Notebook Error Audit](reports/132_notebook_error_audit.csv)
+- [Threshold Validation](reports/133_threshold_validation.csv)
+- [Final Performance Summary](reports/134_final_performance_summary.csv)
+- [Business Recommendations](reports/135_business_recommendations.csv)
+- [Prediction Smoke Test](reports/136_final_prediction_smoke_test.csv)
+- [Deployment Artifact Audit](reports/137_deployment_artifact_audit.csv)
+- [Project Inventory](reports/138_project_inventory.csv)
+- [Final Project Validation](reports/139_final_project_validation.csv)
+- [Day 10 Project Summary](reports/140_day10_summary.json)
+
+---
+
+## 23. Installation and Local Execution
+
+### Prerequisites
+
+- Python 3.14.3
+- Git
+- VS Code or another Python development environment
+
+### Step 1 – Clone the Repository
+
+```bash
+git clone https://github.com/Sankethks27/customer-churn-prediction.git
+```
+
+### Step 2 – Navigate to the Project Directory
+
+```bash
+cd customer-churn-prediction
+```
+
+### Step 3 – Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Step 4 – Activate the Virtual Environment
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### Step 5 – Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 6 – Verify Dependencies
+
+```bash
+python -m pip check
+```
+
+### Step 7 – Run Automated Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+### Step 8 – Launch the Streamlit Application
+
+```bash
+python -m streamlit run app.py
+```
+
+Open the application in your browser:
+
+http://localhost:8501
+
+The saved deployment model can be used without
+retraining the classification model.
+
+---
+
+## 24. Model Reproducibility
+
+To reproduce the complete machine learning workflow:
+
+1. Clone the GitHub repository.
+2. Create the required Python environment.
+3. Install the documented dependencies.
+4. Download the original IBM Telco Customer Churn dataset.
+5. Place the dataset in the documented raw data directory.
+6. Execute notebooks 01 through 08 sequentially.
+7. Execute notebook 09 for deployment validation.
+8. Execute notebook 10 for the final project audit.
+9. Run the automated application tests.
+10. Launch the Streamlit application.
+
+### Reproducibility Configuration
+
+| Configuration | Value |
+|---|---|
+| Python Version | 3.14.3 |
+| Scikit-learn Version | 1.10.0 |
+| Streamlit Version | 1.68.0 |
+| Random State | 42 |
+| Cross-Validation Folds | 5 |
+| Training Split | 80% |
+| Testing Split | 20% |
+| Classification Threshold | 0.45 |
+
+Only trusted serialized model artifacts should be loaded.
+
+---
+
+## 25. Business Recommendations
+
+Based on the exploratory analysis and model results,
+the following customer retention strategies are proposed.
+
+| Business Area | Recommended Strategy |
+|---|---|
+| Contract Management | Evaluate personalized contract renewal incentives |
+| Customer Onboarding | Strengthen engagement during early customer tenure |
+| Internet Services | Investigate fiber optic service satisfaction |
+| Technical Support | Evaluate improvements in customer support |
+| Online Security | Investigate security service adoption opportunities |
+| Billing | Review payment preferences and billing concerns |
+| Customer Retention | Prioritize customers with higher predicted churn risk |
+| Campaign Evaluation | Measure incremental retention using controlled experiments |
+| Model Monitoring | Monitor performance and customer behavior changes |
+
+### Expected Business Value
+
+The solution may help organizations:
+
+- Identify potentially at-risk customers earlier.
+- Reduce missed customer retention opportunities.
+- Prioritize customer engagement.
+- Allocate retention resources more efficiently.
+- Support targeted retention campaigns.
+- Improve data-driven business decisions.
+
+Actual financial benefits and churn reductions require
+controlled business experiments and operational validation.
+
+---
+
+## 26. Project Documentation
+
+Comprehensive technical and business documentation
+is available in the following files.
+
+| Documentation | Description |
+|---|---|
+| [Executive Summary](docs/executive_summary.md) | Business problem, results and recommendations |
+| [Model Card](docs/model_card.md) | Model configuration, intended use and limitations |
+| [Data Dictionary](docs/data_dictionary.md) | Dataset feature definitions |
+| [Project Architecture](docs/project_architecture.md) | End-to-end system architecture |
+| [Reproducibility Guide](docs/reproducibility.md) | Environment and execution instructions |
+| [Interview Preparation](docs/interview_preparation.md) | Technical interview questions and answers |
+| [Changelog](CHANGELOG.md) | Project version history |
+
+### Portfolio Documentation
+
+- [Resume Project Description](portfolio/resume_project.md)
+- [LinkedIn Project Post](portfolio/linkedin_post.md)
+- [Project Presentation](portfolio/project_presentation.md)
+
+---
+
+## 27. Project Deliverables
+
+The project includes:
+
+- Ten documented Jupyter notebooks
+- Reusable Python source code
+- Data quality and validation reports
+- Exploratory data analysis visualizations
+- Statistical analysis reports
+- Eleven baseline and advanced classification models
+- Hyperparameter optimization reports
+- Classification threshold analysis
+- Final trained AdaBoost model
+- Independent test evaluation reports
+- Interactive Streamlit application
+- Single and batch prediction functionality
+- Automated prediction tests
+- Cloud deployment validation
+- Technical documentation
+- Professional portfolio documentation
+
+![Project Deliverables](images/92_project_deliverables_summary.png)
+
+---
+
+## 28. Model Limitations
+
+- Historical customer data may not represent future behavior.
+- Predictions are statistical estimates rather than guarantees.
+- Probability estimates may not be perfectly calibrated.
+- The optimized threshold increases recall at the expense of precision.
+- Customer risk categories are illustrative business rules.
+- Historical associations do not establish causation.
+- Additional fairness and subgroup evaluation is required.
+- Continuous production model monitoring is not implemented.
+- Customer retention recommendations require business testing.
+
+---
+
+## 29. Future Enhancements
+
+- SHAP-based model explainability
+- Customer lifetime value integration
+- Cost-sensitive classification
+- Probability calibration improvement
+- Customer retention campaign optimization
+- Feature drift detection
+- Prediction drift monitoring
+- Automated model retraining
+- Production REST API development
+- Fairness and subgroup performance evaluation
+- MLOps pipeline integration
+- CI/CD automation
+
+---
+
+## 30. Skills Demonstrated
+
+### Data Science
+
+- Data understanding
+- Data cleaning
+- Data validation
+- Exploratory data analysis
+- Statistical hypothesis testing
+- Feature engineering
+- Data visualization
+- Business analytics
+
+### Machine Learning
+
+- Supervised learning
+- Binary classification
+- Logistic Regression
+- Decision Trees
+- Ensemble learning
+- Random Forest
+- AdaBoost
+- Gradient Boosting
+- Cross-validation
+- Hyperparameter optimization
+- Classification threshold optimization
+- Model evaluation
+- Model interpretation
+- Probability calibration analysis
+- Data leakage prevention
+
+### Software Development and Deployment
+
+- Modular Python programming
+- Reusable machine learning pipelines
+- Model serialization
+- Streamlit application development
+- Input validation
+- Automated testing
+- Cloud deployment
+- Git version control
+- GitHub repository management
+- Technical documentation
+
+### Business Analytics
+
+- Customer churn analysis
+- Customer risk segmentation
+- Customer retention strategies
+- Business performance interpretation
+- Data-driven decision support
+
+---
+
+## 31. Project Progress
+
+| Day | Project Stage | Status |
+|---|---|---|
+| Day 1 | Data Understanding | Completed |
+| Day 2 | Data Cleaning and Preprocessing | Completed |
+| Day 3 | Exploratory Data Analysis | Completed |
+| Day 4 | Feature Engineering | Completed |
+| Day 5 | Logistic Regression | Completed |
+| Day 6 | Advanced Classification | Completed |
+| Day 7 | Hyperparameter Tuning | Completed |
+| Day 8 | Final Model Evaluation | Completed |
+| Day 9 | Streamlit Development and Deployment | Completed |
+| Day 10 | Professional Portfolio Preparation | Completed |
+
+### Project Completion: 100%
+
+![Project Completion](images/93_project_completion_dashboard.png)
+
+**Project Status:** Completed
+
+**Project Version:** 1.0.0
+
+---
+
+## 32. Project Conclusion
+
+This project demonstrates the complete end-to-end
+Data Science and Machine Learning lifecycle,
+from raw customer data to an interactive cloud-deployed
+customer churn prediction application.
+
+The final tuned AdaBoost classifier achieved:
+
+- ROC-AUC of 0.8396
+- Accuracy of 76.86%
+- Recall of 71.66%
+- Precision of 54.92%
+- F1 Score of 0.6218
+
+The optimized classification threshold of 0.45
+identified 65 additional actual churners compared
+with the default threshold of 0.50.
+
+The project provides a reproducible framework for
+customer churn prediction, customer risk assessment
+and data-driven customer retention analysis.
+
+---
+
+## 33. Other Portfolio Projects
+
+### Project 1 – E-Commerce Customer Analytics
+
+An end-to-end customer analytics project covering:
+
+- Python data analysis
+- SQL
+- Exploratory data analysis
+- RFM analysis
+- Customer segmentation
+- Clustering
+- Power BI dashboards
+- Business recommendations
+
+[View E-Commerce Customer Analytics Project](https://github.com/Sankethks27/ecommerce-customer-analytics)
+
+---
+
+## 34. Author
+
+### Sanketh
+
+**Data Science | Machine Learning | Data Analytics**
+
+GitHub:
+
+https://github.com/Sankethks27
+
+Project Repository:
+
+https://github.com/Sankethks27/customer-churn-prediction
+
+Live Application:
 
 https://nbu64ocqihjuk9kowbrhdt.streamlit.app/
 
-## Project Progress
+---
 
-- [x] Day 1 - Data Understanding
-- [x] Day 2 - Data Cleaning
-- [x] Day 3 - Exploratory Data Analysis
-- [x] Day 4 - Feature Engineering
-- [x] Day 5 - Logistic Regression
-- [x] Day 6 - Advanced Classification
-- [x] Day 7 - Hyperparameter Tuning
-- [x] Day 8 - Final Model Evaluation
-- [x] Day 9 - Streamlit Deployment
-- [ ] Day 10 - Portfolio Preparation
+## 35. Acknowledgements
 
-## Status
+- IBM Telco Customer Churn Dataset
+- Kaggle
+- Python open-source community
+- Pandas and NumPy contributors
+- Scikit-learn contributors
+- Streamlit Community Cloud
+- GitHub
 
-Project in progress.
+---
+
+## 36. Disclaimer
+
+This project is intended for educational and professional
+portfolio demonstration purposes.
+
+The machine learning predictions and suggested retention
+actions are not intended for direct production customer
+management decisions without additional validation,
+fairness assessment, monitoring and business testing.
+
+---
+
+If you find this project useful, consider giving the
+repository a star.
+
+**Built as part of my End-to-End Data Science Portfolio.**

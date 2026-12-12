@@ -1,0 +1,5 @@
+Risk_Segment,Probability_Range,Recommended_Action,Business_Priority
+Low Risk,0% to below 25%,Maintain regular engagement,Low
+Medium Risk,25% to below 50%,Review customer satisfaction,Moderate
+High Risk,50% to below 75%,Investigate service and contract concerns,High
+Very High Risk,75% to 100%,Prioritize personalized retention review,Critical

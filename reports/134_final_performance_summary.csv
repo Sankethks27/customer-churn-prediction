@@ -1,0 +1,9 @@
+Model,Metric,Value,Description
+AdaBoost,Accuracy,0.7686302342086586,Overall correct classification
+AdaBoost,Precision,0.5491803278688525,Correctness of positive predictions
+AdaBoost,Recall,0.7165775401069518,Proportion of actual churners detected
+AdaBoost,F1_Score,0.6218097447795824,Balance of precision and recall
+AdaBoost,ROC_AUC,0.8395644423777417,Ability to rank churners above non-churners
+AdaBoost,Average_Precision,0.6519805300969548,Summary of precision-recall performance
+AdaBoost,Specificity,0.7874396135265701,Proportion of non-churners correctly identified
+AdaBoost,Brier_Score,0.1667180531516661,Mean squared probability prediction error

@@ -175,3 +175,39 @@ models/sample_customer_input.json
 # Ignore credentials
 .env
 .streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials and secrets
+.env
+.streamlit/secrets.toml
+
+# Private or restricted customer data
+data/raw/
+data/processed/
+data/features/
+data/predictions/
+
+# Generated model artifacts
+models/*.joblib
+models/*.pkl
+
+# Required deployment model
+!models/final_churn_model.joblib
+
+# Deployment metadata
+!models/deployment_metadata.json
+!models/input_schema.json
+!models/batch_prediction_template.csv
+
+# Sample customer record
+models/sample_customer_input.json
