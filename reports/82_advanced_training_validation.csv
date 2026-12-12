@@ -1,0 +1,9 @@
+Model,Class_Labels_Valid,Probability_Validation,Prediction_Validation
+Decision Tree,True,True,True
+Random Forest,True,True,True
+Balanced Random Forest,True,True,True
+K-Nearest Neighbors,True,True,True
+Gradient Boosting,True,True,True
+AdaBoost,True,True,True
+Extra Trees,True,True,True
+Support Vector Machine,True,True,True

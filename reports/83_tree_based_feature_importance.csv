@@ -1,0 +1,415 @@
+Model,Feature,Importance
+AdaBoost,num__tenure,0.2891883788580864
+AdaBoost,cat__OnlineSecurity_No,0.12228096785414033
+AdaBoost,cat__IsLongTermContract_Yes,0.11281664117633639
+AdaBoost,cat__Contract_Two year,0.1102875677308296
+AdaBoost,cat__IsLongTermContract_No,0.09562775799390417
+AdaBoost,cat__InternetService_Fiber optic,0.07291361629550351
+AdaBoost,cat__PaymentMethod_Electronic check,0.04349123514061344
+AdaBoost,num__MonthlyCharges,0.02866462678718341
+AdaBoost,cat__TechSupport_No,0.02446416586709997
+AdaBoost,num__AverageMonthlySpend,0.018793296089794458
+AdaBoost,cat__StreamingMovies_Yes,0.017667740202539337
+AdaBoost,cat__PaperlessBilling_Yes,0.017000622669277085
+AdaBoost,cat__StreamingTV_Yes,0.01528366130963084
+AdaBoost,cat__MultipleLines_No,0.012763343058203334
+AdaBoost,cat__OnlineBackup_No,0.010700777145309693
+AdaBoost,cat__Dependents_No,0.008055601821547985
+AdaBoost,num__TotalCharges,0.0
+AdaBoost,num__TotalServices,0.0
+AdaBoost,num__MonthlyChargeDifference,0.0
+AdaBoost,cat__gender_Female,0.0
+AdaBoost,cat__gender_Male,0.0
+AdaBoost,cat__SeniorCitizen_0,0.0
+AdaBoost,cat__SeniorCitizen_1,0.0
+AdaBoost,cat__Partner_No,0.0
+AdaBoost,cat__Partner_Yes,0.0
+AdaBoost,cat__Dependents_Yes,0.0
+AdaBoost,cat__PhoneService_No,0.0
+AdaBoost,cat__PhoneService_Yes,0.0
+AdaBoost,cat__MultipleLines_No phone service,0.0
+AdaBoost,cat__MultipleLines_Yes,0.0
+AdaBoost,cat__InternetService_DSL,0.0
+AdaBoost,cat__InternetService_No,0.0
+AdaBoost,cat__OnlineSecurity_No internet service,0.0
+AdaBoost,cat__OnlineSecurity_Yes,0.0
+AdaBoost,cat__OnlineBackup_No internet service,0.0
+AdaBoost,cat__OnlineBackup_Yes,0.0
+AdaBoost,cat__DeviceProtection_No,0.0
+AdaBoost,cat__DeviceProtection_No internet service,0.0
+AdaBoost,cat__DeviceProtection_Yes,0.0
+AdaBoost,cat__TechSupport_No internet service,0.0
+AdaBoost,cat__TechSupport_Yes,0.0
+AdaBoost,cat__StreamingTV_No,0.0
+AdaBoost,cat__StreamingTV_No internet service,0.0
+AdaBoost,cat__StreamingMovies_No,0.0
+AdaBoost,cat__StreamingMovies_No internet service,0.0
+AdaBoost,cat__Contract_Month-to-month,0.0
+AdaBoost,cat__Contract_One year,0.0
+AdaBoost,cat__PaperlessBilling_No,0.0
+AdaBoost,cat__PaymentMethod_Bank transfer (automatic),0.0
+AdaBoost,cat__PaymentMethod_Credit card (automatic),0.0
+AdaBoost,cat__PaymentMethod_Mailed check,0.0
+AdaBoost,cat__TenureGroup_0-12 Months,0.0
+AdaBoost,cat__TenureGroup_13-24 Months,0.0
+AdaBoost,cat__TenureGroup_25-36 Months,0.0
+AdaBoost,cat__TenureGroup_37-48 Months,0.0
+AdaBoost,cat__TenureGroup_49-60 Months,0.0
+AdaBoost,cat__TenureGroup_61+ Months,0.0
+AdaBoost,cat__MonthlyChargeGroup_High,0.0
+AdaBoost,cat__MonthlyChargeGroup_Low,0.0
+AdaBoost,cat__MonthlyChargeGroup_Medium,0.0
+AdaBoost,cat__MonthlyChargeGroup_Very High,0.0
+AdaBoost,cat__HasFamily_No,0.0
+AdaBoost,cat__HasFamily_Yes,0.0
+AdaBoost,cat__HasSupportServices_No,0.0
+AdaBoost,cat__HasSupportServices_Yes,0.0
+AdaBoost,cat__HasStreamingServices_No,0.0
+AdaBoost,cat__HasStreamingServices_Yes,0.0
+AdaBoost,cat__IsAutomaticPayment_No,0.0
+AdaBoost,cat__IsAutomaticPayment_Yes,0.0
+Balanced Random Forest,num__tenure,0.07530614974656959
+Balanced Random Forest,cat__IsLongTermContract_Yes,0.0732319254070438
+Balanced Random Forest,num__TotalCharges,0.07212467388280827
+Balanced Random Forest,cat__Contract_Month-to-month,0.06365621947422032
+Balanced Random Forest,num__MonthlyCharges,0.059305711761873506
+Balanced Random Forest,num__AverageMonthlySpend,0.05522864205089071
+Balanced Random Forest,num__MonthlyChargeDifference,0.047754233501950884
+Balanced Random Forest,cat__IsLongTermContract_No,0.044841677882741494
+Balanced Random Forest,cat__OnlineSecurity_No,0.03562213448274059
+Balanced Random Forest,cat__Contract_Two year,0.03468392114022454
+Balanced Random Forest,cat__InternetService_Fiber optic,0.02869603895908407
+Balanced Random Forest,cat__PaymentMethod_Electronic check,0.0217249528240111
+Balanced Random Forest,cat__TenureGroup_0-12 Months,0.021119864448114718
+Balanced Random Forest,cat__TechSupport_No,0.019743798088766355
+Balanced Random Forest,num__TotalServices,0.01595165460752954
+Balanced Random Forest,cat__OnlineBackup_No,0.015072634250637384
+Balanced Random Forest,cat__HasSupportServices_No,0.012588728718990019
+Balanced Random Forest,cat__Contract_One year,0.011118047104020142
+Balanced Random Forest,cat__InternetService_DSL,0.009684899273637332
+Balanced Random Forest,cat__PaperlessBilling_Yes,0.00963025667173275
+Balanced Random Forest,cat__HasSupportServices_Yes,0.009461930424219764
+Balanced Random Forest,cat__IsAutomaticPayment_Yes,0.00935004405023331
+Balanced Random Forest,cat__PaperlessBilling_No,0.008968366314542557
+Balanced Random Forest,cat__gender_Female,0.008677002449851768
+Balanced Random Forest,cat__InternetService_No,0.008523965623948452
+Balanced Random Forest,cat__gender_Male,0.008493712331664701
+Balanced Random Forest,cat__OnlineSecurity_Yes,0.008376905963277528
+Balanced Random Forest,cat__TenureGroup_61+ Months,0.007784358239449719
+Balanced Random Forest,cat__IsAutomaticPayment_No,0.007342307626128589
+Balanced Random Forest,cat__OnlineBackup_Yes,0.006449047132759495
+Balanced Random Forest,cat__MultipleLines_No,0.0063678130438843345
+Balanced Random Forest,cat__DeviceProtection_No,0.00629904599231559
+Balanced Random Forest,cat__OnlineBackup_No internet service,0.006232455858789505
+Balanced Random Forest,cat__StreamingMovies_Yes,0.005937849920697597
+Balanced Random Forest,cat__DeviceProtection_No internet service,0.005846853596878201
+Balanced Random Forest,cat__StreamingMovies_No internet service,0.005831204731225935
+Balanced Random Forest,cat__Partner_Yes,0.005757221734444455
+Balanced Random Forest,cat__PaymentMethod_Bank transfer (automatic),0.005673967012747883
+Balanced Random Forest,cat__Dependents_No,0.0056719108617317715
+Balanced Random Forest,cat__MultipleLines_Yes,0.005650095024404639
+Balanced Random Forest,cat__Partner_No,0.005650024620462653
+Balanced Random Forest,cat__Dependents_Yes,0.0056367134168955405
+Balanced Random Forest,cat__TechSupport_Yes,0.005581727925061249
+Balanced Random Forest,cat__PaymentMethod_Credit card (automatic),0.005557647161306232
+Balanced Random Forest,cat__StreamingTV_No,0.005448193271735912
+Balanced Random Forest,cat__HasFamily_No,0.00542456726757854
+Balanced Random Forest,cat__DeviceProtection_Yes,0.0054035179116933875
+Balanced Random Forest,cat__HasFamily_Yes,0.005330137012298758
+Balanced Random Forest,cat__SeniorCitizen_1,0.005226155703922776
+Balanced Random Forest,cat__StreamingMovies_No,0.005162177950807545
+Balanced Random Forest,cat__StreamingTV_Yes,0.005137859367133338
+Balanced Random Forest,cat__SeniorCitizen_0,0.005066216783120527
+Balanced Random Forest,cat__PaymentMethod_Mailed check,0.0049285009589493285
+Balanced Random Forest,cat__StreamingTV_No internet service,0.004864578972924222
+Balanced Random Forest,cat__TechSupport_No internet service,0.004851220880879867
+Balanced Random Forest,cat__HasStreamingServices_No,0.004795244223824782
+Balanced Random Forest,cat__MonthlyChargeGroup_High,0.004792101616120987
+Balanced Random Forest,cat__TenureGroup_13-24 Months,0.0046137488834348895
+Balanced Random Forest,cat__TenureGroup_25-36 Months,0.004611302888541546
+Balanced Random Forest,cat__TenureGroup_49-60 Months,0.00457355429416759
+Balanced Random Forest,cat__HasStreamingServices_Yes,0.004434516813396865
+Balanced Random Forest,cat__MonthlyChargeGroup_Medium,0.004022662553025327
+Balanced Random Forest,cat__TenureGroup_37-48 Months,0.003716118504839129
+Balanced Random Forest,cat__OnlineSecurity_No internet service,0.0031885391331960412
+Balanced Random Forest,cat__MonthlyChargeGroup_Very High,0.0031376560161500235
+Balanced Random Forest,cat__MonthlyChargeGroup_Low,0.0027718626640154715
+Balanced Random Forest,cat__MultipleLines_No phone service,0.0021738010091209327
+Balanced Random Forest,cat__PhoneService_Yes,0.0021362143271593057
+Balanced Random Forest,cat__PhoneService_No,0.001981215657454193
+Decision Tree,cat__Contract_Month-to-month,0.46725260863060686
+Decision Tree,cat__InternetService_Fiber optic,0.14842161918021152
+Decision Tree,num__tenure,0.14203807852059763
+Decision Tree,num__TotalCharges,0.05406758777050743
+Decision Tree,num__AverageMonthlySpend,0.026830393757643563
+Decision Tree,cat__PaymentMethod_Electronic check,0.026433554316968248
+Decision Tree,cat__TechSupport_No,0.024385751563922455
+Decision Tree,num__MonthlyChargeDifference,0.020927193993625647
+Decision Tree,num__MonthlyCharges,0.020055912636232465
+Decision Tree,cat__HasSupportServices_Yes,0.009934214635937796
+Decision Tree,cat__Contract_One year,0.008380297066708436
+Decision Tree,cat__OnlineBackup_No,0.008240023066711797
+Decision Tree,cat__StreamingMovies_Yes,0.006592345554604375
+Decision Tree,cat__StreamingMovies_No,0.004662558094701727
+Decision Tree,cat__SeniorCitizen_0,0.004464195666317271
+Decision Tree,cat__OnlineSecurity_No,0.004427516229120514
+Decision Tree,cat__MultipleLines_Yes,0.0037158021298449033
+Decision Tree,cat__PaperlessBilling_No,0.0035420331056181162
+Decision Tree,cat__IsAutomaticPayment_No,0.0026364049957285814
+Decision Tree,cat__HasSupportServices_No,0.0025064484521213474
+Decision Tree,cat__MultipleLines_No phone service,0.0023116781249827097
+Decision Tree,cat__IsAutomaticPayment_Yes,0.002254775207814921
+Decision Tree,cat__PaymentMethod_Credit card (automatic),0.0022543302854800785
+Decision Tree,num__TotalServices,0.001993443202870183
+Decision Tree,cat__PaperlessBilling_Yes,0.0016712338111214125
+Decision Tree,cat__gender_Female,0.0
+Decision Tree,cat__gender_Male,0.0
+Decision Tree,cat__SeniorCitizen_1,0.0
+Decision Tree,cat__Partner_No,0.0
+Decision Tree,cat__Partner_Yes,0.0
+Decision Tree,cat__Dependents_No,0.0
+Decision Tree,cat__Dependents_Yes,0.0
+Decision Tree,cat__PhoneService_No,0.0
+Decision Tree,cat__PhoneService_Yes,0.0
+Decision Tree,cat__MultipleLines_No,0.0
+Decision Tree,cat__InternetService_DSL,0.0
+Decision Tree,cat__InternetService_No,0.0
+Decision Tree,cat__OnlineSecurity_No internet service,0.0
+Decision Tree,cat__OnlineSecurity_Yes,0.0
+Decision Tree,cat__OnlineBackup_No internet service,0.0
+Decision Tree,cat__OnlineBackup_Yes,0.0
+Decision Tree,cat__DeviceProtection_No,0.0
+Decision Tree,cat__DeviceProtection_No internet service,0.0
+Decision Tree,cat__DeviceProtection_Yes,0.0
+Decision Tree,cat__TechSupport_No internet service,0.0
+Decision Tree,cat__TechSupport_Yes,0.0
+Decision Tree,cat__StreamingTV_No,0.0
+Decision Tree,cat__StreamingTV_No internet service,0.0
+Decision Tree,cat__StreamingTV_Yes,0.0
+Decision Tree,cat__StreamingMovies_No internet service,0.0
+Decision Tree,cat__Contract_Two year,0.0
+Decision Tree,cat__PaymentMethod_Bank transfer (automatic),0.0
+Decision Tree,cat__PaymentMethod_Mailed check,0.0
+Decision Tree,cat__TenureGroup_0-12 Months,0.0
+Decision Tree,cat__TenureGroup_13-24 Months,0.0
+Decision Tree,cat__TenureGroup_25-36 Months,0.0
+Decision Tree,cat__TenureGroup_37-48 Months,0.0
+Decision Tree,cat__TenureGroup_49-60 Months,0.0
+Decision Tree,cat__TenureGroup_61+ Months,0.0
+Decision Tree,cat__MonthlyChargeGroup_High,0.0
+Decision Tree,cat__MonthlyChargeGroup_Low,0.0
+Decision Tree,cat__MonthlyChargeGroup_Medium,0.0
+Decision Tree,cat__MonthlyChargeGroup_Very High,0.0
+Decision Tree,cat__HasFamily_No,0.0
+Decision Tree,cat__HasFamily_Yes,0.0
+Decision Tree,cat__HasStreamingServices_No,0.0
+Decision Tree,cat__HasStreamingServices_Yes,0.0
+Decision Tree,cat__IsLongTermContract_No,0.0
+Decision Tree,cat__IsLongTermContract_Yes,0.0
+Extra Trees,cat__Contract_Month-to-month,0.06674869450317383
+Extra Trees,cat__IsLongTermContract_No,0.0652672360565017
+Extra Trees,cat__IsLongTermContract_Yes,0.0630924441401468
+Extra Trees,cat__TenureGroup_0-12 Months,0.05224553520668608
+Extra Trees,num__tenure,0.04663479280535787
+Extra Trees,cat__InternetService_Fiber optic,0.03999571122320557
+Extra Trees,cat__OnlineSecurity_No,0.03802949971147319
+Extra Trees,cat__PaymentMethod_Electronic check,0.03335874075231325
+Extra Trees,cat__TechSupport_No,0.03125698345451683
+Extra Trees,num__TotalCharges,0.02541605710040396
+Extra Trees,cat__HasSupportServices_No,0.01863397686342741
+Extra Trees,cat__Contract_Two year,0.01853687732073377
+Extra Trees,num__MonthlyCharges,0.017080770394295227
+Extra Trees,cat__OnlineBackup_No,0.017066241410413536
+Extra Trees,cat__InternetService_DSL,0.01672578359843048
+Extra Trees,num__AverageMonthlySpend,0.01574029182074646
+Extra Trees,cat__HasSupportServices_Yes,0.015270859685421734
+Extra Trees,cat__PaperlessBilling_Yes,0.01413312217639834
+Extra Trees,cat__DeviceProtection_No,0.013518886742638434
+Extra Trees,cat__PaperlessBilling_No,0.013280121972172702
+Extra Trees,num__MonthlyChargeDifference,0.012858148327798961
+Extra Trees,cat__gender_Male,0.012464972050716205
+Extra Trees,cat__gender_Female,0.012168246067561471
+Extra Trees,num__TotalServices,0.011345378713789288
+Extra Trees,cat__OnlineBackup_Yes,0.011056028633652118
+Extra Trees,cat__OnlineSecurity_Yes,0.01033764244171953
+Extra Trees,cat__IsAutomaticPayment_No,0.010134676516793239
+Extra Trees,cat__MultipleLines_No,0.010101124017451647
+Extra Trees,cat__MultipleLines_Yes,0.010063921056901404
+Extra Trees,cat__MonthlyChargeGroup_High,0.010012041568427938
+Extra Trees,cat__IsAutomaticPayment_Yes,0.00986189097324409
+Extra Trees,cat__TenureGroup_61+ Months,0.009581789383942984
+Extra Trees,cat__Contract_One year,0.00919590527182999
+Extra Trees,cat__SeniorCitizen_1,0.008633271876551336
+Extra Trees,cat__TenureGroup_13-24 Months,0.008525799320512083
+Extra Trees,cat__SeniorCitizen_0,0.008309629921238812
+Extra Trees,cat__StreamingTV_No,0.008275656013240883
+Extra Trees,cat__PaymentMethod_Credit card (automatic),0.008274261362407333
+Extra Trees,cat__DeviceProtection_Yes,0.008252665398359808
+Extra Trees,cat__TechSupport_Yes,0.00816283253451891
+Extra Trees,cat__StreamingTV_Yes,0.008038051705477185
+Extra Trees,cat__Dependents_No,0.008001857048438483
+Extra Trees,cat__Partner_No,0.007990517343728165
+Extra Trees,cat__StreamingMovies_Yes,0.007974639626207456
+Extra Trees,cat__Dependents_Yes,0.007904076319633111
+Extra Trees,cat__StreamingMovies_No,0.007721302841839894
+Extra Trees,cat__Partner_Yes,0.007692960071310618
+Extra Trees,cat__HasFamily_Yes,0.007622631371582554
+Extra Trees,cat__HasFamily_No,0.007548910898224216
+Extra Trees,cat__InternetService_No,0.007430145395719245
+Extra Trees,cat__TenureGroup_25-36 Months,0.0073845958592433135
+Extra Trees,cat__MonthlyChargeGroup_Medium,0.007177929270013401
+Extra Trees,cat__PaymentMethod_Bank transfer (automatic),0.007017055674302755
+Extra Trees,cat__HasStreamingServices_Yes,0.006589309993047291
+Extra Trees,cat__PaymentMethod_Mailed check,0.006464209574145935
+Extra Trees,cat__TenureGroup_49-60 Months,0.006405905601017745
+Extra Trees,cat__TenureGroup_37-48 Months,0.006309061097740891
+Extra Trees,cat__HasStreamingServices_No,0.0060539262906834776
+Extra Trees,cat__OnlineSecurity_No internet service,0.0056707912941356365
+Extra Trees,cat__StreamingTV_No internet service,0.0055801334297217505
+Extra Trees,cat__DeviceProtection_No internet service,0.005330589068027373
+Extra Trees,cat__MonthlyChargeGroup_Very High,0.00506967453903861
+Extra Trees,cat__MonthlyChargeGroup_Low,0.004858721221941997
+Extra Trees,cat__TechSupport_No internet service,0.004810655784078669
+Extra Trees,cat__StreamingMovies_No internet service,0.004495142278788967
+Extra Trees,cat__OnlineBackup_No internet service,0.004312853168193232
+Extra Trees,cat__PhoneService_No,0.003049395465900081
+Extra Trees,cat__PhoneService_Yes,0.003006935938909472
+Extra Trees,cat__MultipleLines_No phone service,0.0028395134397932514
+Gradient Boosting,num__tenure,0.1452108379661126
+Gradient Boosting,cat__IsLongTermContract_Yes,0.13780208774662214
+Gradient Boosting,cat__IsLongTermContract_No,0.1279066986635438
+Gradient Boosting,cat__Contract_Month-to-month,0.10743017849369405
+Gradient Boosting,cat__InternetService_Fiber optic,0.0834089542596624
+Gradient Boosting,cat__OnlineSecurity_No,0.0694610082824172
+Gradient Boosting,num__TotalCharges,0.06277415515470831
+Gradient Boosting,cat__TechSupport_No,0.04186328730922297
+Gradient Boosting,num__AverageMonthlySpend,0.04168503533856855
+Gradient Boosting,cat__PaymentMethod_Electronic check,0.038611709590294044
+Gradient Boosting,num__MonthlyCharges,0.038363652380692906
+Gradient Boosting,num__MonthlyChargeDifference,0.03235847134374212
+Gradient Boosting,cat__PaperlessBilling_No,0.012660981539632276
+Gradient Boosting,cat__MultipleLines_No,0.009901492372509747
+Gradient Boosting,cat__OnlineBackup_No,0.008254350494361982
+Gradient Boosting,cat__StreamingMovies_Yes,0.005365359351737006
+Gradient Boosting,cat__Contract_Two year,0.004965108527645583
+Gradient Boosting,cat__PaperlessBilling_Yes,0.00446638161523337
+Gradient Boosting,cat__Contract_One year,0.004345553742853245
+Gradient Boosting,cat__SeniorCitizen_0,0.002493857187900288
+Gradient Boosting,num__TotalServices,0.0020161922215988022
+Gradient Boosting,cat__SeniorCitizen_1,0.0019316131355492582
+Gradient Boosting,cat__gender_Female,0.001692572382722909
+Gradient Boosting,cat__Dependents_Yes,0.001457271922918235
+Gradient Boosting,cat__PaymentMethod_Bank transfer (automatic),0.0013898508360755256
+Gradient Boosting,cat__IsAutomaticPayment_No,0.0013646950440176755
+Gradient Boosting,cat__StreamingTV_Yes,0.0013450906424744287
+Gradient Boosting,cat__MultipleLines_No phone service,0.0012135975231728398
+Gradient Boosting,cat__StreamingMovies_No,0.0009591156578859743
+Gradient Boosting,cat__TechSupport_Yes,0.0009229821613228427
+Gradient Boosting,cat__HasStreamingServices_No,0.0008169126738040251
+Gradient Boosting,cat__HasSupportServices_Yes,0.0007959841341453061
+Gradient Boosting,cat__gender_Male,0.0007401092492616005
+Gradient Boosting,cat__Dependents_No,0.0006328115725069796
+Gradient Boosting,cat__MonthlyChargeGroup_High,0.0005581961431126981
+Gradient Boosting,cat__IsAutomaticPayment_Yes,0.00052678320667259
+Gradient Boosting,cat__DeviceProtection_No,0.00039381912959295524
+Gradient Boosting,cat__TenureGroup_37-48 Months,0.0002905041598405629
+Gradient Boosting,cat__MonthlyChargeGroup_Medium,0.000262919099778659
+Gradient Boosting,cat__PhoneService_No,0.0002598425152756023
+Gradient Boosting,cat__InternetService_DSL,0.000250721659429715
+Gradient Boosting,cat__MultipleLines_Yes,0.00022400463960104322
+Gradient Boosting,cat__TenureGroup_13-24 Months,0.00020975755846886488
+Gradient Boosting,cat__PhoneService_Yes,0.00018508503539500107
+Gradient Boosting,cat__PaymentMethod_Mailed check,0.00010228129844937983
+Gradient Boosting,cat__DeviceProtection_No internet service,9.751784785952916e-05
+Gradient Boosting,cat__OnlineSecurity_Yes,2.4493948761012456e-05
+Gradient Boosting,cat__HasStreamingServices_Yes,3.405384693987536e-06
+Gradient Boosting,cat__Partner_Yes,2.707854457551747e-06
+Gradient Boosting,cat__Partner_No,0.0
+Gradient Boosting,cat__InternetService_No,0.0
+Gradient Boosting,cat__OnlineSecurity_No internet service,0.0
+Gradient Boosting,cat__OnlineBackup_No internet service,0.0
+Gradient Boosting,cat__OnlineBackup_Yes,0.0
+Gradient Boosting,cat__DeviceProtection_Yes,0.0
+Gradient Boosting,cat__TechSupport_No internet service,0.0
+Gradient Boosting,cat__StreamingTV_No,0.0
+Gradient Boosting,cat__StreamingTV_No internet service,0.0
+Gradient Boosting,cat__StreamingMovies_No internet service,0.0
+Gradient Boosting,cat__PaymentMethod_Credit card (automatic),0.0
+Gradient Boosting,cat__TenureGroup_0-12 Months,0.0
+Gradient Boosting,cat__TenureGroup_25-36 Months,0.0
+Gradient Boosting,cat__TenureGroup_49-60 Months,0.0
+Gradient Boosting,cat__TenureGroup_61+ Months,0.0
+Gradient Boosting,cat__MonthlyChargeGroup_Low,0.0
+Gradient Boosting,cat__MonthlyChargeGroup_Very High,0.0
+Gradient Boosting,cat__HasFamily_No,0.0
+Gradient Boosting,cat__HasFamily_Yes,0.0
+Gradient Boosting,cat__HasSupportServices_No,0.0
+Random Forest,num__tenure,0.085331169903993
+Random Forest,num__TotalCharges,0.08012556562553015
+Random Forest,num__MonthlyCharges,0.06931968120634593
+Random Forest,num__AverageMonthlySpend,0.06726799715388956
+Random Forest,cat__IsLongTermContract_Yes,0.056238891182172665
+Random Forest,num__MonthlyChargeDifference,0.05243252953783834
+Random Forest,cat__Contract_Month-to-month,0.0511405926710562
+Random Forest,cat__IsLongTermContract_No,0.03469290354104584
+Random Forest,cat__OnlineSecurity_No,0.033303591256762875
+Random Forest,cat__TenureGroup_0-12 Months,0.02617089377611361
+Random Forest,cat__InternetService_Fiber optic,0.025128705383796288
+Random Forest,cat__PaymentMethod_Electronic check,0.024086425683448102
+Random Forest,cat__TechSupport_No,0.019329506709399754
+Random Forest,num__TotalServices,0.017396020379190857
+Random Forest,cat__Contract_Two year,0.016267087998616703
+Random Forest,cat__HasSupportServices_No,0.01524192782555
+Random Forest,cat__OnlineBackup_No,0.014363875741359246
+Random Forest,cat__HasSupportServices_Yes,0.011391697489052848
+Random Forest,cat__PaperlessBilling_Yes,0.010864748480287794
+Random Forest,cat__DeviceProtection_No,0.01038046182124995
+Random Forest,cat__PaperlessBilling_No,0.010361834652283625
+Random Forest,cat__InternetService_DSL,0.00984667148398291
+Random Forest,cat__gender_Female,0.009666175597784252
+Random Forest,cat__gender_Male,0.00905165910739801
+Random Forest,cat__IsAutomaticPayment_Yes,0.008493911660454845
+Random Forest,cat__IsAutomaticPayment_No,0.008077817867912255
+Random Forest,cat__MultipleLines_No,0.007976128317448894
+Random Forest,cat__OnlineBackup_Yes,0.0076169950948102505
+Random Forest,cat__OnlineSecurity_Yes,0.007573365664380902
+Random Forest,cat__MultipleLines_Yes,0.007525158804888417
+Random Forest,cat__MonthlyChargeGroup_High,0.007234193184196216
+Random Forest,cat__SeniorCitizen_1,0.006957722164854213
+Random Forest,cat__Dependents_No,0.00686034068165457
+Random Forest,cat__InternetService_No,0.006485699192443521
+Random Forest,cat__SeniorCitizen_0,0.006431273538630075
+Random Forest,cat__HasFamily_No,0.006386626565810998
+Random Forest,cat__Partner_Yes,0.006310907861370879
+Random Forest,cat__Contract_One year,0.0062539499262508035
+Random Forest,cat__TechSupport_Yes,0.006197805460346263
+Random Forest,cat__Partner_No,0.006186001908082406
+Random Forest,cat__DeviceProtection_Yes,0.006149597072161084
+Random Forest,cat__HasFamily_Yes,0.00610200796696753
+Random Forest,cat__Dependents_Yes,0.005881024762215994
+Random Forest,cat__PaymentMethod_Bank transfer (automatic),0.005672732472828146
+Random Forest,cat__StreamingTV_No,0.005654102428200453
+Random Forest,cat__TenureGroup_13-24 Months,0.005459722915975334
+Random Forest,cat__StreamingMovies_No,0.0053854916241546005
+Random Forest,cat__StreamingMovies_Yes,0.005371320104152855
+Random Forest,cat__StreamingTV_Yes,0.0053018867226615595
+Random Forest,cat__PaymentMethod_Credit card (automatic),0.005184015616247516
+Random Forest,cat__MonthlyChargeGroup_Medium,0.005134058943271966
+Random Forest,cat__PaymentMethod_Mailed check,0.005129024608601599
+Random Forest,cat__OnlineBackup_No internet service,0.004899357818134359
+Random Forest,cat__HasStreamingServices_Yes,0.004865493274812974
+Random Forest,cat__HasStreamingServices_No,0.00476623268875633
+Random Forest,cat__TenureGroup_61+ Months,0.004757999719341057
+Random Forest,cat__TenureGroup_25-36 Months,0.0046272399152090075
+Random Forest,cat__TenureGroup_37-48 Months,0.004407422938141977
+Random Forest,cat__StreamingTV_No internet service,0.004038309729932979
+Random Forest,cat__TenureGroup_49-60 Months,0.003948948603087127
+Random Forest,cat__MonthlyChargeGroup_Low,0.0038930928927202253
+Random Forest,cat__TechSupport_No internet service,0.00377319753845685
+Random Forest,cat__StreamingMovies_No internet service,0.00324868941969699
+Random Forest,cat__DeviceProtection_No internet service,0.002823668205208929
+Random Forest,cat__MonthlyChargeGroup_Very High,0.002818053099696004
+Random Forest,cat__OnlineSecurity_No internet service,0.0024487889454824358
+Random Forest,cat__PhoneService_Yes,0.0023703151391338243
+Random Forest,cat__PhoneService_No,0.001998414336229151
+Random Forest,cat__MultipleLines_No phone service,0.0019212783968369897

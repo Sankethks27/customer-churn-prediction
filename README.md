@@ -242,6 +242,80 @@ final model evaluation.
 Trained model pipelines are generated locally
 by executing the Day 5 notebook.
 
+## Advanced Classification and Ensemble Learning
+
+Eight advanced machine learning models were
+developed to improve and compare customer
+churn prediction performance.
+
+### Advanced Models
+
+| Model | Algorithm Category |
+|---|---|
+| Decision Tree | Tree-Based Learning |
+| Random Forest | Bagging Ensemble |
+| Balanced Random Forest | Class-Weighted Ensemble |
+| K-Nearest Neighbors | Distance-Based Learning |
+| Support Vector Machine | Margin-Based Learning |
+| Gradient Boosting | Boosting Ensemble |
+| AdaBoost | Adaptive Boosting |
+| Extra Trees | Randomized Tree Ensemble |
+
+### Evaluation Strategy
+
+- Stratified five-fold cross-validation
+- Random state of 42
+- Reusable preprocessing pipelines
+- Out-of-fold probability predictions
+- ROC-AUC as the primary ranking metric
+- Generalization gap analysis
+
+### Combined Model Comparison
+
+Eleven classification models were evaluated,
+including three baseline models and eight
+advanced classification models.
+
+![Model Ranking](images/42_combined_model_roc_auc_ranking.png)
+
+### Model Performance Heatmap
+
+![Performance Heatmap](images/48_combined_model_performance_heatmap.png)
+
+### ROC Curve Comparison
+
+![ROC Curves](images/46_advanced_model_roc_curves.png)
+
+### Precision-Recall Comparison
+
+![Precision Recall](images/47_advanced_model_precision_recall_curves.png)
+
+### Feature Importance
+
+![Random Forest Importance](images/50_random_forest_feature_importance.png)
+
+![Gradient Boosting Importance](images/51_gradient_boosting_feature_importance.png)
+
+### Customer Risk Segmentation
+
+![Customer Risk Segments](images/53_advanced_model_customer_risk_segments.png)
+
+### Evaluation Reports
+
+- reports/76_advanced_cv_summary.csv
+- reports/78_combined_model_performance.csv
+- reports/86_combined_model_ranking.csv
+- reports/87_hyperparameter_tuning_shortlist.csv
+
+### Hyperparameter Tuning
+
+Three leading advanced classification models
+and Logistic Regression were shortlisted
+for hyperparameter optimization.
+
+The held-out test dataset remains reserved
+for final model evaluation.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
@@ -249,7 +323,7 @@ by executing the Day 5 notebook.
 - [x] Day 3 - Exploratory Data Analysis
 - [x] Day 4 - Feature Engineering
 - [x] Day 5 - Logistic Regression
-- [ ] Day 6 - Advanced Classification
+- [x] Day 6 - Advanced Classification
 - [ ] Day 7 - Hyperparameter Tuning
 - [ ] Day 8 - Model Evaluation
 - [ ] Day 9 - Streamlit Deployment

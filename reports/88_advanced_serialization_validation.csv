@@ -1,0 +1,9 @@
+Model,Prediction_Match,Probability_Match,File_Size_KB
+Decision Tree,True,True,6.798828125
+Random Forest,True,True,3746.8134765625
+Balanced Random Forest,True,True,3891.7900390625
+K-Nearest Neighbors,True,True,377.68359375
+Gradient Boosting,True,True,43.4306640625
+AdaBoost,True,True,16.70703125
+Extra Trees,True,True,5563.48828125
+Support Vector Machine,True,True,403.220703125
