@@ -1,0 +1,20 @@
+Validation,Passed
+Training customer count,True
+Original feature count,True
+Cross-validation folds,True
+Complete validation coverage,True
+Tuning candidate count,True
+Completed search count,True
+Optimized model count,True
+Search configuration count,True
+Optimal parameter availability,True
+Valid OOF probabilities,True
+Threshold count,True
+Optimal threshold range,True
+Development F1 optimization,True
+Unique customer identifiers,True
+Customer prediction count,True
+Serialized prediction consistency,True
+Serialized probability consistency,True
+Final model artifact exists,True
+Final metadata exists,True

@@ -1,0 +1,5 @@
+Model,Search_Method,Possible_Combinations,Evaluated_Combinations,Cross_Validation_Folds,Expected_CV_Fits
+Logistic Regression,GridSearchCV,12,12,5,60
+AdaBoost,RandomizedSearchCV,16,12,5,60
+Gradient Boosting,RandomizedSearchCV,576,12,5,60
+Random Forest,RandomizedSearchCV,324,12,5,60

@@ -1,0 +1,6 @@
+Model,Filename,Prediction_Match,Probability_Match,File_Size_KB
+Logistic Regression,tuned_logistic_regression.joblib,True,True,3.2451171875
+AdaBoost,tuned_adaboost.joblib,True,True,29.310546875
+Gradient Boosting,tuned_gradient_boosting.joblib,True,True,153.6953125
+Random Forest,tuned_random_forest.joblib,True,True,1113.2197265625
+Final Model Candidate,final_model_candidate.joblib,True,True,29.310546875

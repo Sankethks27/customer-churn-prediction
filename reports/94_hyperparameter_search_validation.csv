@@ -1,0 +1,5 @@
+Model,Configurations_Evaluated,Best_Score_Valid,Parameters_Valid,Estimator_Available
+Logistic Regression,12,True,True,True
+AdaBoost,12,True,True,True
+Gradient Boosting,12,True,True,True
+Random Forest,12,True,True,True

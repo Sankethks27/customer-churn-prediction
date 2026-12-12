@@ -1,0 +1,61 @@
+{
+    "project": "Customer Churn Prediction",
+    "day": 7,
+    "stage": "Hyperparameter Tuning",
+    "training_customers": 5634,
+    "original_features": 19,
+    "random_state": 42,
+    "cross_validation_folds": 5,
+    "tuning_candidates": [
+        "Logistic Regression",
+        "AdaBoost",
+        "Gradient Boosting",
+        "Random Forest"
+    ],
+    "models_optimized": 4,
+    "configurations_evaluated": 48,
+    "cross_validation_fits": 240,
+    "best_hyperparameters": {
+        "Logistic Regression": {
+            "classifier__C": 100,
+            "classifier__class_weight": null
+        },
+        "AdaBoost": {
+            "classifier__n_estimators": 200,
+            "classifier__learning_rate": 0.5
+        },
+        "Gradient Boosting": {
+            "classifier__subsample": 0.9,
+            "classifier__n_estimators": 200,
+            "classifier__min_samples_leaf": 1,
+            "classifier__max_depth": 4,
+            "classifier__learning_rate": 0.01
+        },
+        "Random Forest": {
+            "classifier__n_estimators": 100,
+            "classifier__min_samples_split": 10,
+            "classifier__min_samples_leaf": 5,
+            "classifier__max_features": "log2",
+            "classifier__max_depth": 10
+        }
+    },
+    "selected_model": "AdaBoost",
+    "selected_configuration": "Tuned",
+    "selected_model_filename": "final_model_candidate.joblib",
+    "metadata_filename": "final_model_metadata.json",
+    "selected_model_cv_roc_auc": 0.8475175460297741,
+    "default_threshold": 0.5,
+    "optimal_threshold": 0.45,
+    "threshold_selection_metric": "F1 Score",
+    "default_f1_score": 0.5916114790286976,
+    "optimized_f1_score": 0.6372147454651843,
+    "thresholds_evaluated": 81,
+    "held_out_test_used": false,
+    "final_test_evaluated": false,
+    "visualizations_generated": 13,
+    "csv_reports_generated": 18,
+    "model_artifacts_generated": 6,
+    "prediction_files_generated": 1,
+    "validation_passed": true,
+    "sklearn_version": "1.10.0"
+}

@@ -316,6 +316,68 @@ for hyperparameter optimization.
 The held-out test dataset remains reserved
 for final model evaluation.
 
+## Hyperparameter Tuning and Model Optimization
+
+Four classification models shortlisted during
+the advanced classification stage were optimized
+using cross-validated hyperparameter searches.
+
+### Optimization Techniques
+
+- GridSearchCV
+- RandomizedSearchCV
+- Stratified five-fold cross-validation
+- ROC-AUC based model selection
+- Classification threshold optimization
+
+### Tuned Versus Untuned Performance
+
+![Tuned Model Comparison](images/54_tuned_vs_untuned_roc_auc.png)
+
+### Hyperparameter Optimization Improvement
+
+![Tuning Improvement](images/55_hyperparameter_tuning_improvement.png)
+
+### Optimized Model Performance
+
+![Performance Heatmap](images/58_tuned_model_performance_heatmap.png)
+
+### Final Model Candidate Ranking
+
+![Final Model Ranking](images/63_final_model_candidate_ranking.png)
+
+### Classification Threshold Optimization
+
+The classification threshold was selected using
+development out-of-fold predictions and F1 Score.
+
+![Threshold Optimization](images/64_classification_threshold_optimization.png)
+
+### Confusion Matrix Comparison
+
+![Threshold Comparison](images/65_threshold_confusion_matrix_comparison.png)
+
+### Customer Retention Trade-Off
+
+![Retention Trade-Off](images/66_customer_retention_threshold_tradeoff.png)
+
+### Model Optimization Reports
+
+- reports/96_best_hyperparameters.csv
+- reports/97_tuned_model_cv_summary.csv
+- reports/98_tuned_vs_untuned_comparison.csv
+- reports/103_final_model_candidate_ranking.csv
+- reports/104_classification_threshold_analysis.csv
+- reports/109_day7_summary.json
+
+### Final Model Preparation
+
+The selected model candidate and classification
+threshold have been saved for independent
+evaluation and future application deployment.
+
+The held-out test dataset remains unused.
+
 ## Project Progress
 
 - [x] Day 1 - Data Understanding
@@ -324,8 +386,8 @@ for final model evaluation.
 - [x] Day 4 - Feature Engineering
 - [x] Day 5 - Logistic Regression
 - [x] Day 6 - Advanced Classification
-- [ ] Day 7 - Hyperparameter Tuning
-- [ ] Day 8 - Model Evaluation
+- [x] Day 7 - Hyperparameter Tuning
+- [ ] Day 8 - Final Model Evaluation
 - [ ] Day 9 - Streamlit Deployment
 - [ ] Day 10 - Portfolio Preparation
 

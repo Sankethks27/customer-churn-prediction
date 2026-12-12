@@ -1,0 +1,15 @@
+Model,Parameter,Optimal_Value
+Logistic Regression,classifier__C,100
+Logistic Regression,classifier__class_weight,null
+AdaBoost,classifier__n_estimators,200
+AdaBoost,classifier__learning_rate,0.5
+Gradient Boosting,classifier__subsample,0.9
+Gradient Boosting,classifier__n_estimators,200
+Gradient Boosting,classifier__min_samples_leaf,1
+Gradient Boosting,classifier__max_depth,4
+Gradient Boosting,classifier__learning_rate,0.01
+Random Forest,classifier__n_estimators,100
+Random Forest,classifier__min_samples_split,10
+Random Forest,classifier__min_samples_leaf,5
+Random Forest,classifier__max_features,"""log2"""
+Random Forest,classifier__max_depth,10

@@ -1,0 +1,5 @@
+Model,Search_Method,Possible_Combinations,Evaluated_Combinations,Cross_Validation_Folds,Expected_CV_Fits,Tuning_Time_Seconds,ROC_AUC_Mean
+Logistic Regression,GridSearchCV,12,12,5,60,17.28150870000536,0.8471565136860703
+AdaBoost,RandomizedSearchCV,16,12,5,60,95.09875839999586,0.8475175460297741
+Gradient Boosting,RandomizedSearchCV,576,12,5,60,128.6813519999996,0.8471547670980563
+Random Forest,RandomizedSearchCV,324,12,5,60,94.99937299999874,0.8458797768962392

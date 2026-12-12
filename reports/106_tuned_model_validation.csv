@@ -1,0 +1,5 @@
+Model,Class_Labels_Valid,Probability_Validation,Prediction_Validation
+Logistic Regression,True,True,True
+AdaBoost,True,True,True
+Gradient Boosting,True,True,True
+Random Forest,True,True,True

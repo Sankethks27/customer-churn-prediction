@@ -1,0 +1,15 @@
+Model,Parameter,Candidate_Values,Number_of_Values
+Logistic Regression,classifier__C,"[0.001, 0.01, 0.1, 1, 10, 100]",6
+Logistic Regression,classifier__class_weight,"[null, ""balanced""]",2
+AdaBoost,classifier__n_estimators,"[50, 100, 150, 200]",4
+AdaBoost,classifier__learning_rate,"[0.01, 0.1, 0.5, 1.0]",4
+Gradient Boosting,classifier__n_estimators,"[50, 100, 150, 200]",4
+Gradient Boosting,classifier__learning_rate,"[0.01, 0.05, 0.1, 0.2]",4
+Gradient Boosting,classifier__max_depth,"[2, 3, 4, 5]",4
+Gradient Boosting,classifier__min_samples_leaf,"[1, 5, 10]",3
+Gradient Boosting,classifier__subsample,"[0.7, 0.9, 1.0]",3
+Random Forest,classifier__n_estimators,"[100, 200, 300]",3
+Random Forest,classifier__max_depth,"[5, 10, 15, null]",4
+Random Forest,classifier__min_samples_split,"[2, 5, 10]",3
+Random Forest,classifier__min_samples_leaf,"[1, 2, 5]",3
+Random Forest,classifier__max_features,"[""sqrt"", ""log2"", 0.5]",3
